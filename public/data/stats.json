@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-25T15:37:02Z",
+  "totalModels": 16,
+  "totalProducts": 160,
+  "totalCategories": 9,
+  "productsWithImage": 98,
+  "productsWithPrice": 160,
+  "featuredProducts": 32,
+  "postedProducts": 83,
+  "totalImageFiles": 111,
+  "totalImagesMB": 8.23,
+  "productsByCategory": {
+    "floor-mat": 35,
+    "screen-film": 22,
+    "sunshade": 18,
+    "key-case": 25,
+    "organizer": 19,
+    "charger": 6,
+    "accessories": 22,
+    "exterior": 13
+  },
+  "productsByShop": {
+    "Shopee": 160
+  },
+  "skippedEmptyModels": [],
+  "pillowOptimized": true
+}
