@@ -11,7 +11,7 @@ pages_build_output_dir = "dist"
 # - CONSTELLATION_API_TOKEN : Bearer token required for GET /api/metrics
 # - CLICK_WEBHOOK_URL       : Optional HTTPS webhook (e.g., Google Apps Script) for click logging
 
-# Optional free Cloudflare KV binding for persistent aggregated outbound click counts
-# [[kv_namespaces]]
-# binding = "CLICKS_KV"
-# id = "YOUR_KV_NAMESPACE_ID"
+# Free Cloudflare KV binding for persistent aggregated outbound click counts
+[[kv_namespaces]]
+binding = "CLICKS_KV"
+id = "2250f66a653d4e6193f3133f4ab56273"
