@@ -1,14 +1,17 @@
-name = "car-affiliate-storefront"
+name = "autoselect-th"
 compatibility_date = "2026-01-01"
 pages_build_output_dir = "dist"
 
-# Optional environment variables (set real values in Cloudflare Dashboard > Settings > Environment variables)
+# Optional non-secret environment variables (set in Cloudflare Dashboard > Settings > Environment variables)
 # [vars]
 # ENABLE_DEFAULT_SHEET_CSV = "true"
 # SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1s-GiGsnQmNeZxXgJoMptqOS1X3C7K62bjL_d5A1nGCU/export?format=csv&gid=0"
-# CLICK_WEBHOOK_URL = "https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec"
 
-# Optional free Cloudflare KV binding for click counters
+# Secrets (NEVER commit real values — set via Cloudflare Dashboard Secrets or `wrangler pages secret put`)
+# - CONSTELLATION_API_TOKEN : Bearer token required for GET /api/metrics
+# - CLICK_WEBHOOK_URL       : Optional HTTPS webhook (e.g., Google Apps Script) for click logging
+
+# Optional free Cloudflare KV binding for persistent aggregated outbound click counts
 # [[kv_namespaces]]
 # binding = "CLICKS_KV"
 # id = "YOUR_KV_NAMESPACE_ID"

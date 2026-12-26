@@ -9,10 +9,10 @@ export default function ModelCard({ model, isActive, onSelect }) {
     <button
       type="button"
       onClick={() => onSelect(model.slug)}
-      className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border bg-white text-left transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500/40 ${
+      className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border bg-white text-left transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-lime-400/50 ${
         isActive
-          ? 'border-blue-500 shadow-glow ring-1 ring-blue-500/30'
-          : 'border-slate-200/90 shadow-soft hover:-translate-y-1 hover:border-blue-300 hover:shadow-card'
+          ? 'border-lime-500 shadow-glow ring-1 ring-lime-500/40'
+          : 'border-slate-200/90 shadow-soft hover:-translate-y-1 hover:border-zinc-400 hover:shadow-card'
       }`}
     >
       {/* Cover Image */}
@@ -26,8 +26,8 @@ export default function ModelCard({ model, isActive, onSelect }) {
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           />
         ) : (
-          <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-800 via-blue-950 to-slate-950 p-4 text-center">
-            <CarFront className="h-10 w-10 text-blue-400/80 transition-transform duration-300 group-hover:scale-110" />
+          <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-zinc-800 via-zinc-900 to-zinc-950 p-4 text-center">
+            <CarFront className="h-10 w-10 text-lime-400/80 transition-transform duration-300 group-hover:scale-110" />
             <span className="mt-2 font-display text-sm font-semibold text-white/90">
               {model.name}
             </span>
@@ -53,7 +53,7 @@ export default function ModelCard({ model, isActive, onSelect }) {
       {/* Info Footer */}
       <div className="flex flex-1 flex-col justify-between p-3.5 sm:p-4">
         <div>
-          <h3 className="font-display text-sm font-bold text-slate-900 transition-colors group-hover:text-blue-600 sm:text-base">
+          <h3 className="font-display text-sm font-bold text-slate-900 transition-colors group-hover:text-zinc-700 sm:text-base">
             {model.name}
           </h3>
           {model.category && (
@@ -61,7 +61,7 @@ export default function ModelCard({ model, isActive, onSelect }) {
           )}
         </div>
 
-        <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-xs font-semibold text-blue-600">
+        <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-2.5 text-xs font-bold text-zinc-900 transition-colors group-hover:text-lime-700">
           <span>ดูของแต่งรุ่นนี้</span>
           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1" />
         </div>

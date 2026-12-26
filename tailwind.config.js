@@ -30,8 +30,8 @@ export default {
       },
       boxShadow: {
         soft: '0 2px 16px -4px rgba(15, 23, 42, 0.08), 0 1px 4px -1px rgba(15, 23, 42, 0.04)',
-        card: '0 8px 30px -10px rgba(15, 23, 42, 0.12)',
-        glow: '0 0 0 1px rgba(59, 130, 246, 0.25), 0 12px 32px -12px rgba(37, 99, 235, 0.35)',
+        card: '0 8px 30px -10px rgba(15, 23, 42, 0.14)',
+        glow: '0 0 0 1px rgba(163, 230, 53, 0.45), 0 12px 32px -12px rgba(132, 204, 22, 0.35)',
       },
       keyframes: {
         fadeIn: {

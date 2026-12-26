@@ -4,6 +4,9 @@ const CORS_HEADERS = {
   'Access-Control-Allow-Headers': 'Content-Type',
 };
 
+const DEDUPE_WINDOW_MS = 3000;
+const recentEvents = new Map();
+
 function jsonResponse(payload, status = 200) {
   return new Response(JSON.stringify(payload), {
     status,
@@ -18,6 +21,15 @@ function jsonResponse(payload, status = 200) {
 function cleanText(value, maxLen = 120) {
   if (value === null || value === undefined) return '';
   return String(value).trim().slice(0, maxLen);
+}
+
+function pruneRecent(now) {
+  if (recentEvents.size < 200) return;
+  for (const [key, ts] of recentEvents.entries()) {
+    if (now - ts > DEDUPE_WINDOW_MS) {
+      recentEvents.delete(key);
+    }
+  }
 }
 
 async function forwardToWebhook(webhookUrl, event) {
@@ -37,11 +49,23 @@ async function forwardToWebhook(webhookUrl, event) {
   }
 }
 
+async function incrementKv(kv, key) {
+  const current = Number((await kv.get(key)) || '0');
+  await kv.put(key, String(current + 1));
+}
+
 async function saveToKv(kv, event) {
   try {
-    const key = `click:${event.modelSlug || 'unknown'}:${event.productId || 'unknown'}`;
-    const current = Number((await kv.get(key)) || '0');
-    await kv.put(key, String(current + 1));
+    const day = event.timestamp.slice(0, 10);
+    await Promise.all([
+      incrementKv(kv, 'agg:total'),
+      incrementKv(kv, `agg:day:${day}`),
+      incrementKv(kv, `agg:model:${event.modelSlug}`),
+      incrementKv(kv, `agg:product:${event.productId}`),
+      ...(event.utmSource
+        ? [incrementKv(kv, `agg:utm:${event.utmSource}`)]
+        : []),
+    ]);
   } catch {
     // Non-fatal
   }
@@ -62,25 +86,49 @@ export async function onRequestPost(context) {
   }
 
   const productId = cleanText(body?.productId, 120);
-  const modelSlug = cleanText(body?.modelSlug, 100);
-  const shop = cleanText(body?.shop, 60);
+  const modelSlug = cleanText(body?.modelSlug, 100) || 'unknown';
+  const shop = cleanText(body?.shop, 60) || 'unknown';
+  const utmSource = cleanText(body?.utmSource, 64);
+  const utmMedium = cleanText(body?.utmMedium, 64);
+  const utmCampaign = cleanText(body?.utmCampaign, 64);
+  const eventId = cleanText(body?.eventId, 160);
 
   if (!productId) {
     return jsonResponse({ ok: false, error: 'productId is required' }, 400);
   }
 
+  // Soft duplicate prevention within short window (per isolate)
+  const now = Date.now();
+  pruneRecent(now);
+  const dedupeKey = eventId || `${modelSlug}:${productId}:${utmSource}`;
+  const prevTs = recentEvents.get(dedupeKey) || 0;
+  if (now - prevTs < DEDUPE_WINDOW_MS) {
+    return jsonResponse({
+      ok: true,
+      logged: false,
+      deduplicated: true,
+      note: 'Duplicate click suppressed within window',
+      timestamp: new Date(now).toISOString(),
+    });
+  }
+  recentEvents.set(dedupeKey, now);
+
+  // Privacy-minimized event: no IP, no raw user-agent, no cookies
   const event = {
+    type: 'outbound_click',
+    eventId: eventId || undefined,
     productId,
-    modelSlug: modelSlug || 'unknown',
-    shop: shop || 'unknown',
-    timestamp: new Date().toISOString(),
-    referer: cleanText(request.headers.get('referer'), 200),
-    country: cleanText(request.cf?.country, 10),
+    modelSlug,
+    shop,
+    timestamp: new Date(now).toISOString(),
+    ...(utmSource ? { utmSource } : {}),
+    ...(utmMedium ? { utmMedium } : {}),
+    ...(utmCampaign ? { utmCampaign } : {}),
     runtime: 'cloudflare-pages-functions',
+    isConfirmedOrder: false,
   };
 
-  // Safe structured log (visible in Cloudflare Pages Functions logs)
-  console.log(JSON.stringify({ type: 'affiliate_click', ...event }));
+  console.log(JSON.stringify(event));
 
   const tasks = [];
   const webhookUrl = env?.CLICK_WEBHOOK_URL;
@@ -108,6 +156,7 @@ export async function onRequestPost(context) {
   return jsonResponse({
     ok: true,
     logged: true,
+    deduplicated: false,
     webhookScheduled,
     kvScheduled,
     timestamp: event.timestamp,

@@ -13,15 +13,19 @@ export async function onRequestGet(context) {
   const sheetConfigured = Boolean(env?.SHEET_CSV_URL);
   const webhookConfigured = Boolean(env?.CLICK_WEBHOOK_URL);
   const kvConfigured = Boolean(env?.CLICKS_KV);
+  const constellationAuthConfigured = Boolean(env?.CONSTELLATION_API_TOKEN);
 
   const payload = {
     ok: true,
+    brand: 'AutoSelect TH',
+    apiVersion: '1.1',
     mode: sheetConfigured ? 'cloudflare-live-sheet' : 'cloudflare-static-fallback',
     updatedAt: new Date().toISOString(),
     features: {
       sheetConfigured,
       webhookConfigured,
       kvConfigured,
+      constellationAuthConfigured,
     },
   };
 

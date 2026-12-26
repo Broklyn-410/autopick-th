@@ -33,7 +33,7 @@ export default function ModelShowroom({
       {/* Section Header */}
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-blue-600">
+          <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-lime-700">
             <CarFront className="h-4 w-4" />
             <span>Step 1 · เลือกรุ่นรถของคุณ</span>
           </div>
@@ -59,8 +59,8 @@ export default function ModelShowroom({
             onClick={() => setSelectedBrand('ALL')}
             className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
               selectedBrand === 'ALL'
-                ? 'bg-slate-900 text-white shadow-sm'
-                : 'border border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:text-slate-900'
+                ? 'bg-zinc-950 text-lime-300 shadow-sm'
+                : 'border border-slate-200 bg-white text-slate-600 hover:border-zinc-400 hover:text-zinc-900'
             }`}
           >
             ทุกยี่ห้อ ({models.length})
@@ -72,8 +72,8 @@ export default function ModelShowroom({
               onClick={() => setSelectedBrand(brand)}
               className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
                 selectedBrand === brand
-                  ? 'bg-blue-600 text-white shadow-sm'
-                  : 'border border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:text-blue-600'
+                  ? 'bg-lime-400 text-zinc-950 shadow-sm'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:border-lime-400 hover:text-zinc-900'
               }`}
             >
               {brand} ({count})

@@ -75,10 +75,10 @@ export default function ActiveModelBar({
 
       {/* Active Model Hero Banner */}
       {activeModel ? (
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-r from-slate-900 via-slate-900 to-blue-950 text-white shadow-card">
+        <div className="overflow-hidden rounded-2xl border border-zinc-800 bg-gradient-to-r from-zinc-950 via-zinc-900 to-zinc-950 text-white shadow-card">
           <div className="flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:justify-between sm:p-6">
             <div className="flex items-center gap-4">
-              <div className="relative h-20 w-28 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-slate-800 sm:h-24 sm:w-36">
+              <div className="relative h-20 w-28 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-zinc-800 sm:h-24 sm:w-36">
                 {activeModel.image && !imgError ? (
                   <img
                     src={activeModel.image}
@@ -87,19 +87,19 @@ export default function ActiveModelBar({
                     className="h-full w-full object-cover"
                   />
                 ) : (
-                  <div className="flex h-full w-full items-center justify-center bg-slate-800">
-                    <CarFront className="h-8 w-8 text-blue-400" />
+                  <div className="flex h-full w-full items-center justify-center bg-zinc-800">
+                    <CarFront className="h-8 w-8 text-lime-400" />
                   </div>
                 )}
               </div>
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   {activeModel.brand && (
-                    <span className="rounded-full bg-blue-500/20 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-blue-300 ring-1 ring-blue-400/30">
+                    <span className="rounded-full bg-lime-400/15 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-lime-300 ring-1 ring-lime-400/30">
                       {activeModel.brand}
                     </span>
                   )}
-                  <span className="rounded-full bg-orange-500/20 px-2.5 py-0.5 text-[11px] font-semibold text-orange-300">
+                  <span className="rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-semibold text-zinc-200">
                     {resultCount} รายการ
                   </span>
                 </div>
@@ -156,10 +156,10 @@ export default function ActiveModelBar({
                     key={m.slug}
                     type="button"
                     onClick={() => onSelectModel(m.slug)}
-                    className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition ${
+                    className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold transition ${
                       isCurrent
-                        ? 'bg-blue-500 text-white shadow-sm'
-                        : 'bg-white/10 text-slate-200 hover:bg-white/20 hover:text-white'
+                        ? 'bg-lime-400 text-zinc-950 shadow-sm'
+                        : 'bg-white/10 text-zinc-200 hover:bg-white/20 hover:text-white'
                     }`}
                   >
                     {m.name}
@@ -221,8 +221,8 @@ export default function ActiveModelBar({
                 onClick={() => onSelectCategory(cat.name)}
                 className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
                   selectedCategory === cat.name
-                    ? 'bg-blue-600 text-white shadow-sm'
-                    : 'bg-slate-100 text-slate-600 hover:bg-blue-50 hover:text-blue-700'
+                    ? 'bg-lime-400 text-zinc-950 shadow-sm'
+                    : 'bg-slate-100 text-slate-600 hover:bg-lime-100 hover:text-zinc-900'
                 }`}
               >
                 {cat.name}
