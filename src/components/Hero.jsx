@@ -40,7 +40,7 @@ export default function Hero({
           {/* Headline */}
           <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
             โชว์รูมของแต่งรถ{' '}
-            <span className="bg-gradient-to-r from-lime-300 via-white to-zinc-300 bg-clip-text text-transparent">
+            <span className="text-lime-400">
               แยกตามรุ่นชัดเจน
             </span>
           </h1>
