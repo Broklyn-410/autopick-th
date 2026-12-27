@@ -924,32 +924,48 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
         )
 
         by_url: dict[str, dict[str, Any]] = {}
+        used_srcs: set[Path] = set()
 
-        # Load any root *_extracomm.json inside the module folder
+        # 1. Load .txt files FIRST so positional item_01.jpg, item_02.jpg... match 1-to-1!
+        for tf in sorted(mod_folder.glob("*.txt")):
+            parsed_txt = parse_txt_products(tf)
+            for idx, it in enumerate(parsed_txt):
+                url = it["affiliate_url"]
+                if url not in by_url:
+                    if it.get("local_image_src") is None and idx < len(available_imgs):
+                        candidate = available_imgs[idx]
+                        if candidate not in used_srcs:
+                            it["local_image_src"] = candidate
+                            used_srcs.add(candidate)
+                    elif isinstance(it.get("local_image_src"), Path):
+                        used_srcs.add(it["local_image_src"])
+                    by_url[url] = it
+
+        # 2. Supplement with any root *_extracomm.json (ONLY use image_file if it actually exists on disk; never steal used images!)
         for jf in sorted(mod_folder.glob("*.json")):
             if "survey" in jf.name.lower():
                 continue
             try:
                 raw_list = json.loads(jf.read_text(encoding="utf-8-sig"))
                 if isinstance(raw_list, list):
-                    for idx, item in enumerate(raw_list):
+                    for item in raw_list:
                         if not isinstance(item, dict):
                             continue
                         url = str(item.get("affiliate_link") or item.get("affiliateUrl") or item.get("link") or item.get("url") or "").strip()
-                        if not url.startswith("http"):
+                        if not url.startswith("http") or url in by_url:
                             continue
                         title = str(item.get("title") or item.get("label") or mod_name).strip()
                         img_file = str(item.get("image_file") or item.get("image") or "").strip()
                         img_src = None
                         if img_file and (images_sub / img_file).exists():
-                            img_src = images_sub / img_file
-                        elif idx < len(available_imgs):
-                            img_src = available_imgs[idx]
-                        price_val = parse_price(item.get("price")) if "parse_price" in globals() else None
+                            candidate = images_sub / img_file
+                            if candidate not in used_srcs:
+                                img_src = candidate
+                                used_srcs.add(candidate)
                         by_url[url] = {
                             "title": title,
                             "affiliate_url": url,
-                            "price": price_val,
+                            "price": None,
                             "discount": None,
                             "category_hint": str(item.get("label") or mod_name),
                             "raw_text": title,
@@ -957,18 +973,6 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
                         }
             except Exception as exc:
                 print(f"[warn] Module JSON parse error {jf}: {exc}", file=sys.stderr)
-
-        # Supplement with all .txt files directly inside the module folder
-        for tf in sorted(mod_folder.glob("*.txt")):
-            parsed_txt = parse_txt_products(tf)
-            for idx, it in enumerate(parsed_txt):
-                url = it["affiliate_url"]
-                if url not in by_url:
-                    if it.get("local_image_src") is None and idx < len(available_imgs):
-                        it["local_image_src"] = available_imgs[idx]
-                    by_url[url] = it
-                elif by_url[url].get("local_image_src") is None and it.get("local_image_src") is not None:
-                    by_url[url]["local_image_src"] = it["local_image_src"]
 
         img_counter = 0
         for url, it in by_url.items():
