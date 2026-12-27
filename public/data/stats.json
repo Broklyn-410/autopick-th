@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-25T15:37:02Z",
-  "totalModels": 16,
-  "totalProducts": 160,
+  "updatedAt": "2026-12-27T01:45:06Z",
+  "totalModels": 28,
+  "totalProducts": 277,
   "totalCategories": 9,
-  "productsWithImage": 98,
-  "productsWithPrice": 160,
-  "featuredProducts": 32,
-  "postedProducts": 83,
-  "totalImageFiles": 111,
-  "totalImagesMB": 8.23,
+  "productsWithImage": 257,
+  "productsWithPrice": 215,
+  "featuredProducts": 56,
+  "postedProducts": 0,
+  "totalImageFiles": 279,
+  "totalImagesMB": 20.62,
   "productsByCategory": {
-    "floor-mat": 35,
-    "screen-film": 22,
-    "sunshade": 18,
-    "key-case": 25,
-    "organizer": 19,
-    "charger": 6,
-    "accessories": 22,
-    "exterior": 13
+    "floor-mat": 56,
+    "screen-film": 34,
+    "sunshade": 28,
+    "key-case": 44,
+    "organizer": 31,
+    "charger": 10,
+    "accessories": 38,
+    "exterior": 36
   },
   "productsByShop": {
-    "Shopee": 160
+    "Shopee": 277
   },
   "skippedEmptyModels": [],
   "pillowOptimized": true

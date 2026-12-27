@@ -35,14 +35,32 @@ export default function Footer({ totalModels, totalProducts, updatedAt, onResetH
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="inline-flex w-fit items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-4 py-2 text-xs font-medium text-zinc-200 transition hover:border-lime-400/70 hover:text-lime-300"
-          >
-            <ArrowUp className="h-3.5 w-3.5" />
-            <span>กลับขึ้นด้านบน</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="https://www.facebook.com/AutoSelectTH"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-medium text-zinc-200 transition hover:border-blue-400 hover:text-white"
+            >
+              <span>Facebook</span>
+            </a>
+            <a
+              href="https://www.youtube.com/@AutoSelectTH"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-2 text-xs font-medium text-zinc-200 transition hover:border-red-400 hover:text-white"
+            >
+              <span>YouTube</span>
+            </a>
+            <button
+              type="button"
+              onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+              className="inline-flex w-fit items-center gap-1.5 rounded-full border border-zinc-800 bg-zinc-900 px-4 py-2 text-xs font-medium text-zinc-200 transition hover:border-lime-400/70 hover:text-lime-300"
+            >
+              <ArrowUp className="h-3.5 w-3.5" />
+              <span>กลับขึ้นด้านบน</span>
+            </button>
+          </div>
         </div>
 
         <div className="mt-8 border-t border-zinc-800/80 pt-5 text-[11px] leading-relaxed text-zinc-500">

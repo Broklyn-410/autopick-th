@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:37:02Z",
+  "updatedAt": "2026-12-27T01:45:06Z",
   "models": [
     {
       "id": "geely-ex5",
@@ -11,12 +11,21 @@
       "productCount": 17
     },
     {
+      "id": "toyota-hilux-travo",
+      "slug": "toyota-hilux-travo",
+      "name": "Toyota Hilux Travo",
+      "brand": "Toyota",
+      "category": "Pickup",
+      "image": "./images/toyota-hilux-travo/item_01.jpg",
+      "productCount": 14
+    },
+    {
       "id": "avatr-07",
       "slug": "avatr-07",
       "name": "Avatr 07",
       "brand": "Avatr",
       "category": "EV SUV",
-      "image": "./images/avatr-07/item_01.jpg",
+      "image": "./images/avatr-07/cover.jpg",
       "productCount": 10
     },
     {
@@ -56,12 +65,30 @@
       "productCount": 10
     },
     {
+      "id": "ford-ranger-next-gen",
+      "slug": "ford-ranger-next-gen",
+      "name": "Ford Ranger Next-Gen",
+      "brand": "Ford",
+      "category": "Pickup",
+      "image": "./images/ford-ranger-next-gen/item_01.jpg",
+      "productCount": 10
+    },
+    {
       "id": "gac-aion-v",
       "slug": "gac-aion-v",
       "name": "GAC Aion V",
       "brand": "GAC Aion",
       "category": "EV SUV",
-      "image": "./images/gac-aion-v/item_01.jpg",
+      "image": "./images/gac-aion-v/cover.jpg",
+      "productCount": 10
+    },
+    {
+      "id": "honda-civic",
+      "slug": "honda-civic",
+      "name": "Honda Civic",
+      "brand": "Honda",
+      "category": "Sedan",
+      "image": "./images/honda-civic/cover.jpg",
       "productCount": 10
     },
     {
@@ -74,12 +101,30 @@
       "productCount": 10
     },
     {
+      "id": "mg-im5",
+      "slug": "mg-im5",
+      "name": "MG IM5",
+      "brand": "MG",
+      "category": "EV Sedan",
+      "image": "./images/mg-im5/cover.jpg",
+      "productCount": 10
+    },
+    {
       "id": "mg-im6",
       "slug": "mg-im6",
       "name": "MG IM6",
       "brand": "MG",
       "category": "EV SUV",
       "image": "./images/mg-im6/cover.jpg",
+      "productCount": 10
+    },
+    {
+      "id": "mitsubishi-triton",
+      "slug": "mitsubishi-triton",
+      "name": "Mitsubishi Triton",
+      "brand": "Mitsubishi",
+      "category": "Pickup",
+      "image": "./images/mitsubishi-triton/item_01.jpg",
       "productCount": 10
     },
     {
@@ -106,7 +151,25 @@
       "name": "Tesla Model 3 / Y",
       "brand": "Tesla",
       "category": "EV Sedan / SUV",
-      "image": "",
+      "image": "./images/tesla-model-3-y/cover.jpg",
+      "productCount": 10
+    },
+    {
+      "id": "toyota-camry-hev",
+      "slug": "toyota-camry-hev",
+      "name": "Toyota Camry HEV",
+      "brand": "Toyota",
+      "category": "HEV Sedan",
+      "image": "./images/toyota-camry-hev/cover.jpg",
+      "productCount": 10
+    },
+    {
+      "id": "toyota-corolla-cross",
+      "slug": "toyota-corolla-cross",
+      "name": "Toyota Corolla Cross",
+      "brand": "Toyota",
+      "category": "HEV SUV",
+      "image": "./images/toyota-corolla-cross/cover.jpg",
       "productCount": 10
     },
     {
@@ -128,6 +191,15 @@
       "productCount": 10
     },
     {
+      "id": "xpeng-l03",
+      "slug": "xpeng-l03",
+      "name": "XPENG L03",
+      "brand": "XPENG",
+      "category": "EV Sedan",
+      "image": "./images/xpeng-l03/cover.jpg",
+      "productCount": 10
+    },
+    {
       "id": "zeekr-7x",
       "slug": "zeekr-7x",
       "name": "Zeekr 7X",
@@ -135,6 +207,42 @@
       "category": "EV SUV",
       "image": "./images/zeekr-7x/cover.jpg",
       "productCount": 10
+    },
+    {
+      "id": "ford-ranger-raptor",
+      "slug": "ford-ranger-raptor",
+      "name": "Ford Ranger Raptor",
+      "brand": "Ford",
+      "category": "Pickup",
+      "image": "./images/ford-ranger-raptor/item_01.jpg",
+      "productCount": 9
+    },
+    {
+      "id": "isuzu-d-max",
+      "slug": "isuzu-d-max",
+      "name": "Isuzu D-Max",
+      "brand": "Isuzu",
+      "category": "Pickup",
+      "image": "./images/isuzu-d-max/item_01.jpg",
+      "productCount": 9
+    },
+    {
+      "id": "xpeng-g9l",
+      "slug": "xpeng-g9l",
+      "name": "XPENG G9L",
+      "brand": "XPENG",
+      "category": "EV SUV",
+      "image": "./images/xpeng-g9l/cover.jpg",
+      "productCount": 9
+    },
+    {
+      "id": "geely-riddara-rd6",
+      "slug": "geely-riddara-rd6",
+      "name": "Geely Riddara RD6",
+      "brand": "Geely",
+      "category": "EV Pickup",
+      "image": "./images/geely-riddara-rd6/item_01.jpg",
+      "productCount": 6
     },
     {
       "id": "mazda-cx-6e",
@@ -426,14 +534,14 @@
       "affiliateUrl": "https://s.shopee.co.th/6fjpNpDIEk",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 47 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-905c2833",
@@ -448,14 +556,14 @@
       "affiliateUrl": "https://s.shopee.co.th/9pgr9eeyNg",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 28 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-1127a2ec",
@@ -470,14 +578,14 @@
       "affiliateUrl": "https://s.shopee.co.th/8poJxpPoZO",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 4 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-98b57884",
@@ -492,14 +600,14 @@
       "affiliateUrl": "https://s.shopee.co.th/7VIwNOCkZO",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "ม่านบังแดด & หลังคา",
         "ขายดี 56 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-f792be8a",
@@ -514,14 +622,14 @@
       "affiliateUrl": "https://s.shopee.co.th/50bbOo5Qvq",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 234 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-a4a1b56b",
@@ -536,14 +644,14 @@
       "affiliateUrl": "https://s.shopee.co.th/5LERnQkvM4",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "กล่องเก็บของ & คอนโซล",
         "ขายดี 220 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-70f61f57",
@@ -558,14 +666,14 @@
       "affiliateUrl": "https://s.shopee.co.th/9fNQxPDJnO",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 1พัน+ ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-3c488bdc",
@@ -580,14 +688,14 @@
       "affiliateUrl": "https://s.shopee.co.th/1qeZd1PH2W",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "ที่วางมือถือ & ชาร์จ",
         "ขายดี 69 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-3911ab9b",
@@ -602,14 +710,14 @@
       "affiliateUrl": "https://s.shopee.co.th/5VXrzltJQQ",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 273 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "byd-sealion-7-eb706034",
@@ -624,14 +732,14 @@
       "affiliateUrl": "https://s.shopee.co.th/4B2UPKFzG7",
       "imageUrl": "",
       "localImage": "",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "BYD Sealion 7",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 132 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mazda-cx-6e-125f7523",
@@ -646,14 +754,14 @@
       "affiliateUrl": "https://s.shopee.co.th/9pguRHm6nF",
       "imageUrl": "./images/mazda-cx-6e/item_01.jpg",
       "localImage": "./images/mazda-cx-6e/item_01.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mazda CX-6e",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 242 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mazda-cx-6e-2c3d3987",
@@ -668,14 +776,14 @@
       "affiliateUrl": "https://s.shopee.co.th/8fUx390JNy",
       "imageUrl": "./images/mazda-cx-6e/item_02.jpg",
       "localImage": "./images/mazda-cx-6e/item_02.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mazda CX-6e",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 152 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mazda-cx-6e-70fd261c",
@@ -690,14 +798,14 @@
       "affiliateUrl": "https://s.shopee.co.th/3BA0V2gQJN",
       "imageUrl": "./images/mazda-cx-6e/item_03.jpg",
       "localImage": "./images/mazda-cx-6e/item_03.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mazda CX-6e",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 59 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-1abdf280",
@@ -710,16 +818,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1CvSVSRWT",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_01.jpg",
+      "localImage": "./images/deepal-s05/item_01.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 93 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-b7e9222b",
@@ -732,16 +840,16 @@
       "category": "screen-film",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3Vmncwx2yv",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_02.jpg",
+      "localImage": "./images/deepal-s05/item_02.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 320 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-686f853c",
@@ -754,16 +862,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/115SeMnfUK",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_03.jpg",
+      "localImage": "./images/deepal-s05/item_03.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 130 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-70fac80d",
@@ -776,16 +884,16 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3g6DpHMXpQ",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_04.jpg",
+      "localImage": "./images/deepal-s05/item_04.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "ม่านบังแดด & หลังคา",
         "ขายดี 17 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-75c9dede",
@@ -798,16 +906,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/115SeONQM0",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_05.jpg",
+      "localImage": "./images/deepal-s05/item_05.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 13 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-34ce3e0a",
@@ -820,16 +928,16 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/9fNQyKytYA",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_06.jpg",
+      "localImage": "./images/deepal-s05/item_06.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "กล่องเก็บของ & คอนโซล",
         "ขายดี 181 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-52111304",
@@ -842,16 +950,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8AYdBbD07E",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_07.jpg",
+      "localImage": "./images/deepal-s05/item_07.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 55 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-e3370fff",
@@ -864,16 +972,16 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8VBTaEK7xZ",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_08.jpg",
+      "localImage": "./images/deepal-s05/item_08.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "ม่านบังแดด & หลังคา",
         "ขายดี 3 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-66239b4f",
@@ -886,16 +994,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8Ks3NwXlO5",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_09.jpg",
+      "localImage": "./images/deepal-s05/item_09.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 186 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s05-9d1b9922",
@@ -908,16 +1016,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/6VQPCaDfJi",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s05/item_10.jpg",
+      "localImage": "./images/deepal-s05/item_10.jpg",
+      "source": "local",
       "tags": [
         "Deepal S05",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 1พัน+ ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-57fb985b",
@@ -930,16 +1038,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/LpnUbJdVl",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_01.jpg",
+      "localImage": "./images/deepal-s07/item_01.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 171 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-fc5a9051",
@@ -952,16 +1060,16 @@
       "category": "screen-film",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3qPff2oRl3",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_02.jpg",
+      "localImage": "./images/deepal-s07/item_02.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 35 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-2903a521",
@@ -974,16 +1082,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/70MhQsFzNY",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_03.jpg",
+      "localImage": "./images/deepal-s07/item_03.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 44 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-14cf6c32",
@@ -996,16 +1104,16 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/A00J0OmdNU",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_04.jpg",
+      "localImage": "./images/deepal-s07/item_04.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "ม่านบังแดด & หลังคา",
         "ขายดี 18 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-7521c240",
@@ -1018,16 +1126,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/9V42PUWKQu",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_05.jpg",
+      "localImage": "./images/deepal-s07/item_05.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 658 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-700aca5b",
@@ -1040,16 +1148,16 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1LiKgUjpPo",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_06.jpg",
+      "localImage": "./images/deepal-s07/item_06.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "กล่องเก็บของ & คอนโซล",
         "ขายดี 3 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-3de43736",
@@ -1062,16 +1170,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/7VIy1q8gFW",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_07.jpg",
+      "localImage": "./images/deepal-s07/item_07.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 55 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-673c31ae",
@@ -1084,16 +1192,16 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/AUwZbMrdAb",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_08.jpg",
+      "localImage": "./images/deepal-s07/item_08.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "ม่านบังแดด & หลังคา",
         "ขายดี 3 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-7627b687",
@@ -1106,16 +1214,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1W1ksq7TgR",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_09.jpg",
+      "localImage": "./images/deepal-s07/item_09.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 275 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "deepal-s07-58e1a1fc",
@@ -1128,16 +1236,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/50bd3H8afI",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/deepal-s07/item_10.jpg",
+      "localImage": "./images/deepal-s07/item_10.jpg",
+      "source": "local",
       "tags": [
         "Deepal S07",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 191 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "denza-d9-6ef402ce",
@@ -1637,8 +1745,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/5Av3bVv9B8",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/geely-ex5/item_03.jpg",
+      "localImage": "./images/geely-ex5/item_03.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1659,8 +1767,8 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/2LasEKDVHC",
-      "imageUrl": "./images/geely-ex5/item_03.jpg",
-      "localImage": "./images/geely-ex5/item_03.jpg",
+      "imageUrl": "./images/geely-ex5/item_04.jpg",
+      "localImage": "./images/geely-ex5/item_04.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1682,8 +1790,8 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/9pgtA7kXzu",
-      "imageUrl": "./images/geely-ex5/item_04.jpg",
-      "localImage": "./images/geely-ex5/item_04.jpg",
+      "imageUrl": "./images/geely-ex5/item_05.jpg",
+      "localImage": "./images/geely-ex5/item_05.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1704,8 +1812,8 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/7Ag7zEvG3J",
-      "imageUrl": "./images/geely-ex5/item_05.jpg",
-      "localImage": "./images/geely-ex5/item_05.jpg",
+      "imageUrl": "./images/geely-ex5/item_06.jpg",
+      "localImage": "./images/geely-ex5/item_06.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1726,8 +1834,8 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/2qX8pIJsIo",
-      "imageUrl": "./images/geely-ex5/item_06.jpg",
-      "localImage": "./images/geely-ex5/item_06.jpg",
+      "imageUrl": "./images/geely-ex5/item_07.jpg",
+      "localImage": "./images/geely-ex5/item_07.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1748,8 +1856,8 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8AYfB7BXdJ",
-      "imageUrl": "./images/geely-ex5/item_07.jpg",
-      "localImage": "./images/geely-ex5/item_07.jpg",
+      "imageUrl": "./images/geely-ex5/item_08.jpg",
+      "localImage": "./images/geely-ex5/item_08.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1770,8 +1878,8 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/gSeFLA837",
-      "imageUrl": "./images/geely-ex5/item_08.jpg",
-      "localImage": "./images/geely-ex5/item_08.jpg",
+      "imageUrl": "./images/geely-ex5/item_09.jpg",
+      "localImage": "./images/geely-ex5/item_09.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1792,8 +1900,8 @@
       "category": "exterior",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/5VXu0ELQWW",
-      "imageUrl": "./images/geely-ex5/item_09.jpg",
-      "localImage": "./images/geely-ex5/item_09.jpg",
+      "imageUrl": "./images/geely-ex5/item_10.jpg",
+      "localImage": "./images/geely-ex5/item_10.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1814,8 +1922,8 @@
       "category": "screen-film",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8fUyZ5mw6z",
-      "imageUrl": "./images/geely-ex5/item_10.jpg",
-      "localImage": "./images/geely-ex5/item_10.jpg",
+      "imageUrl": "./images/geely-ex5/item_11.jpg",
+      "localImage": "./images/geely-ex5/item_11.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1837,8 +1945,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8poOlNiRYp",
-      "imageUrl": "./images/geely-ex5/item_11.jpg",
-      "localImage": "./images/geely-ex5/item_11.jpg",
+      "imageUrl": "./images/geely-ex5/item_12.jpg",
+      "localImage": "./images/geely-ex5/item_12.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1859,8 +1967,8 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/2qXBcMfVvW",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/geely-ex5/item_13.jpg",
+      "localImage": "./images/geely-ex5/item_13.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1881,8 +1989,8 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3VmsPbbTKy",
-      "imageUrl": "./images/geely-ex5/item_12.jpg",
-      "localImage": "./images/geely-ex5/item_12.jpg",
+      "imageUrl": "./images/geely-ex5/item_14.jpg",
+      "localImage": "./images/geely-ex5/item_14.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1903,8 +2011,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/6AndaW0RvB",
-      "imageUrl": "./images/geely-ex5/item_13.jpg",
-      "localImage": "./images/geely-ex5/item_13.jpg",
+      "imageUrl": "./images/geely-ex5/item_15.jpg",
+      "localImage": "./images/geely-ex5/item_15.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1924,8 +2032,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8fUyZ7N2K5",
-      "imageUrl": "./images/geely-ex5/item_14.jpg",
-      "localImage": "./images/geely-ex5/item_14.jpg",
+      "imageUrl": "./images/geely-ex5/item_16.jpg",
+      "localImage": "./images/geely-ex5/item_16.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -1946,8 +2054,8 @@
       "category": "exterior",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/7Kzayg08od",
-      "imageUrl": "./images/geely-ex5/item_15.jpg",
-      "localImage": "./images/geely-ex5/item_15.jpg",
+      "imageUrl": "./images/geely-ex5/item_17.jpg",
+      "localImage": "./images/geely-ex5/item_17.jpg",
       "source": "local",
       "tags": [
         "Geely EX5",
@@ -2188,14 +2296,14 @@
       "affiliateUrl": "https://s.shopee.co.th/4fymzWoNJw",
       "imageUrl": "./images/mg-im6/item_01.jpg",
       "localImage": "./images/mg-im6/item_01.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 17 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-9632a957",
@@ -2210,14 +2318,14 @@
       "affiliateUrl": "https://s.shopee.co.th/2qX8oAUcZV",
       "imageUrl": "./images/mg-im6/item_02.jpg",
       "localImage": "./images/mg-im6/item_02.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 89 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-e2b73e35",
@@ -2232,14 +2340,14 @@
       "affiliateUrl": "https://s.shopee.co.th/4VfMnF1sE4",
       "imageUrl": "./images/mg-im6/item_03.jpg",
       "localImage": "./images/mg-im6/item_03.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 1 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-29904e6d",
@@ -2254,14 +2362,14 @@
       "affiliateUrl": "https://s.shopee.co.th/20y1oeo1fX",
       "imageUrl": "./images/mg-im6/item_04.jpg",
       "localImage": "./images/mg-im6/item_04.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "ม่านบังแดด & หลังคา",
         "ขายดี 4 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-8ba92645",
@@ -2276,14 +2384,14 @@
       "affiliateUrl": "https://s.shopee.co.th/1qebcMOtDs",
       "imageUrl": "./images/mg-im6/item_05.jpg",
       "localImage": "./images/mg-im6/item_05.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 3พัน+ ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-d6336950",
@@ -2298,14 +2406,14 @@
       "affiliateUrl": "https://s.shopee.co.th/2VuIPb09g4",
       "imageUrl": "./images/mg-im6/item_06.jpg",
       "localImage": "./images/mg-im6/item_06.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "กล่องเก็บของ & คอนโซล",
         "ขายดี 98 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-b12603ea",
@@ -2320,14 +2428,14 @@
       "affiliateUrl": "https://s.shopee.co.th/1qebcNgI6A",
       "imageUrl": "./images/mg-im6/item_07.jpg",
       "localImage": "./images/mg-im6/item_07.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 274 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-15d0c236",
@@ -2342,14 +2450,14 @@
       "affiliateUrl": "https://s.shopee.co.th/5frKBRip8F",
       "imageUrl": "./images/mg-im6/item_08.jpg",
       "localImage": "./images/mg-im6/item_08.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 55 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-1c94360c",
@@ -2364,7 +2472,7 @@
       "affiliateUrl": "https://s.shopee.co.th/6AnamNTNyN",
       "imageUrl": "./images/mg-im6/item_09.jpg",
       "localImage": "./images/mg-im6/item_09.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "ฟิล์มกันรอย & หน้าจอ",
@@ -2372,7 +2480,7 @@
         "ตรงรุ่น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mg-im6-d4b51890",
@@ -2387,14 +2495,14 @@
       "affiliateUrl": "https://s.shopee.co.th/8VBVYfpqob",
       "imageUrl": "./images/mg-im6/item_10.jpg",
       "localImage": "./images/mg-im6/item_10.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "MG IM6",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 37 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-dceadaff",
@@ -2409,14 +2517,14 @@
       "affiliateUrl": "https://s.shopee.co.th/AKdCYDK4pp",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_01.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_01.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 32 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-ec543ac3",
@@ -2431,14 +2539,14 @@
       "affiliateUrl": "https://s.shopee.co.th/7VJ1B17Qgq",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_02.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_02.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 507 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-dca68fbc",
@@ -2453,14 +2561,14 @@
       "affiliateUrl": "https://s.shopee.co.th/1LiNph8VFJ",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_03.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_03.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 657 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-98054e0a",
@@ -2475,14 +2583,14 @@
       "affiliateUrl": "https://s.shopee.co.th/4B2ZCuXoAX",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_04.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_04.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "ม่านบังแดด & หลังคา",
         "ขายดี 4 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-b017b97d",
@@ -2497,14 +2605,14 @@
       "affiliateUrl": "https://s.shopee.co.th/1BOxdPNAbq",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_05.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_05.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 34 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-0cd2dce9",
@@ -2519,7 +2627,7 @@
       "affiliateUrl": "https://s.shopee.co.th/115XR70Var",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_06.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_06.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "กล่องเก็บของ & คอนโซล",
@@ -2527,7 +2635,7 @@
         "ตรงรุ่น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-292567d9",
@@ -2542,14 +2650,14 @@
       "affiliateUrl": "https://s.shopee.co.th/80FHlz9XUI",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_07.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_07.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "ของแต่งภายนอก & กันรอย",
         "ขายดี 283 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-b910baab",
@@ -2564,14 +2672,14 @@
       "affiliateUrl": "https://s.shopee.co.th/1qeeQfAgJ6",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_08.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_08.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 168 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-caaf083d",
@@ -2586,14 +2694,14 @@
       "affiliateUrl": "https://s.shopee.co.th/7fcRNO1bY4",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_09.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_09.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 359 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "mitsubishi-xforce-hev-df487bd4",
@@ -2608,14 +2716,14 @@
       "affiliateUrl": "https://s.shopee.co.th/2Lav1aZS1F",
       "imageUrl": "./images/mitsubishi-xforce-hev/item_10.jpg",
       "localImage": "./images/mitsubishi-xforce-hev/item_10.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "Mitsubishi XForce HEV",
         "ของแต่งภายนอก & กันรอย",
         "ขายดี 829 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-c0929ad5",
@@ -2630,7 +2738,7 @@
       "affiliateUrl": "https://s.shopee.co.th/3g6Ic382cN",
       "imageUrl": "./images/omoda-c5-ev/item_01.jpg",
       "localImage": "./images/omoda-c5-ev/item_01.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "พรมปูพื้น & ถาดท้าย",
@@ -2638,7 +2746,7 @@
         "ตรงรุ่น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-63d73473",
@@ -2653,14 +2761,14 @@
       "affiliateUrl": "https://s.shopee.co.th/8VBYMwNjsN",
       "imageUrl": "./images/omoda-c5-ev/item_02.jpg",
       "localImage": "./images/omoda-c5-ev/item_02.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 5 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-9a42f20a",
@@ -2675,14 +2783,14 @@
       "affiliateUrl": "https://s.shopee.co.th/40j90gIfpt",
       "imageUrl": "./images/omoda-c5-ev/item_03.jpg",
       "localImage": "./images/omoda-c5-ev/item_03.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 2 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-15d44407",
@@ -2697,14 +2805,14 @@
       "affiliateUrl": "https://s.shopee.co.th/5LEWb8qmbB",
       "imageUrl": "./images/omoda-c5-ev/item_04.jpg",
       "localImage": "./images/omoda-c5-ev/item_04.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "ม่านบังแดด & หลังคา",
         "ขายดี 93 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-d4cce958",
@@ -2719,14 +2827,14 @@
       "affiliateUrl": "https://s.shopee.co.th/gSh2Zhsr8",
       "imageUrl": "./images/omoda-c5-ev/item_05.jpg",
       "localImage": "./images/omoda-c5-ev/item_05.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 3 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-20ffec86",
@@ -2741,14 +2849,14 @@
       "affiliateUrl": "https://s.shopee.co.th/20y4d2GgFm",
       "imageUrl": "./images/omoda-c5-ev/item_06.jpg",
       "localImage": "./images/omoda-c5-ev/item_06.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "กล่องเก็บของ & คอนโซล",
         "ขายดี 25 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-5735c255",
@@ -2763,7 +2871,7 @@
       "affiliateUrl": "https://s.shopee.co.th/2BHUpLuOpP",
       "imageUrl": "./images/omoda-c5-ev/item_07.jpg",
       "localImage": "./images/omoda-c5-ev/item_07.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "ของแต่งภายนอก & กันรอย",
@@ -2771,7 +2879,7 @@
         "ตรงรุ่น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-a3cc25fa",
@@ -2786,14 +2894,14 @@
       "affiliateUrl": "https://s.shopee.co.th/AKdCYMyIk1",
       "imageUrl": "./images/omoda-c5-ev/item_08.jpg",
       "localImage": "./images/omoda-c5-ev/item_08.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 606 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-00342fdf",
@@ -2808,14 +2916,14 @@
       "affiliateUrl": "https://s.shopee.co.th/4VfPbeXmBz",
       "imageUrl": "./images/omoda-c5-ev/item_09.jpg",
       "localImage": "./images/omoda-c5-ev/item_09.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 270 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "omoda-c5-ev-fa585c3d",
@@ -2830,14 +2938,14 @@
       "affiliateUrl": "https://s.shopee.co.th/4B2ZD2mWFk",
       "imageUrl": "./images/omoda-c5-ev/item_10.jpg",
       "localImage": "./images/omoda-c5-ev/item_10.jpg",
-      "source": "local+sheet",
+      "source": "local",
       "tags": [
         "OMODA C5 EV",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 78 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "tesla-model-3-y-739ec0a0",
@@ -2850,8 +2958,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/5frIUbKtEC",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_01.jpg",
+      "localImage": "./images/tesla-model-3-y/item_01.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -2872,8 +2980,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1BOt8LOHQa",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_02.jpg",
+      "localImage": "./images/tesla-model-3-y/item_02.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -2894,8 +3002,8 @@
       "category": "screen-film",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/8VBTrpfWpZ",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_03.jpg",
+      "localImage": "./images/tesla-model-3-y/item_03.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -2916,8 +3024,8 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/2qX77QehNE",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_04.jpg",
+      "localImage": "./images/tesla-model-3-y/item_04.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -2938,8 +3046,8 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/5Av1tjCzKV",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_05.jpg",
+      "localImage": "./images/tesla-model-3-y/item_05.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -2960,8 +3068,8 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/4B2Uhtzgbg",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_06.jpg",
+      "localImage": "./images/tesla-model-3-y/item_06.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -2981,8 +3089,8 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1qeZvcqI6T",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_07.jpg",
+      "localImage": "./images/tesla-model-3-y/item_07.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -3003,8 +3111,8 @@
       "category": "charger",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/6L6zHuHE37",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_08.jpg",
+      "localImage": "./images/tesla-model-3-y/item_08.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -3025,8 +3133,8 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/5Av1tm2dIy",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_09.jpg",
+      "localImage": "./images/tesla-model-3-y/item_09.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -3047,8 +3155,8 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/907kSpFXQz",
-      "imageUrl": "",
-      "localImage": "",
+      "imageUrl": "./images/tesla-model-3-y/item_10.jpg",
+      "localImage": "./images/tesla-model-3-y/item_10.jpg",
       "source": "local",
       "tags": [
         "Tesla Model 3 / Y",
@@ -3069,9 +3177,9 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/A00J81kp7a",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_01.jpg",
+      "localImage": "./images/xpeng-g6/item_01.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "พรมปูพื้น & ถาดท้าย",
@@ -3079,7 +3187,7 @@
         "ตรงรุ่น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-23b8ae24",
@@ -3092,16 +3200,16 @@
       "category": "screen-film",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3B9yzTslY8",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_02.jpg",
+      "localImage": "./images/xpeng-g6/item_02.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 64 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-61bbad91",
@@ -3114,16 +3222,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1BOubodq9j",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_03.jpg",
+      "localImage": "./images/xpeng-g6/item_03.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 42 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-b7b6f3a6",
@@ -3136,16 +3244,16 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1W1l0RJftR",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_04.jpg",
+      "localImage": "./images/xpeng-g6/item_04.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "ม่านบังแดด & หลังคา",
         "ขายดี 81 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-475bf2f7",
@@ -3158,16 +3266,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/LpncJ6FaU",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_05.jpg",
+      "localImage": "./images/xpeng-g6/item_05.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 38 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-9b049514",
@@ -3180,15 +3288,15 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/907lwFVD3R",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_06.jpg",
+      "localImage": "./images/xpeng-g6/item_06.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "กล่องเก็บของ & คอนโซล"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-860e099e",
@@ -3201,16 +3309,16 @@
       "category": "exterior",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/9KkcKsCHWE",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_07.jpg",
+      "localImage": "./images/xpeng-g6/item_07.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "ของแต่งภายนอก & กันรอย",
         "ขายดี 93 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-53045477",
@@ -3223,16 +3331,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3VmpOAKkR0",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_08.jpg",
+      "localImage": "./images/xpeng-g6/item_08.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 54 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-2e3f69c6",
@@ -3245,16 +3353,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1gLBCo4E25",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_09.jpg",
+      "localImage": "./images/xpeng-g6/item_09.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 1พัน+ ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "xpeng-g6-2f40a4e3",
@@ -3267,16 +3375,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/9pgsvor4sg",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/xpeng-g6/item_10.jpg",
+      "localImage": "./images/xpeng-g6/item_10.jpg",
+      "source": "local",
       "tags": [
         "XPENG G6",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 909 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "toyota-yaris-cross-6d3d8c49",
@@ -3510,16 +3618,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1gL9mCBHN4",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_01.jpg",
+      "localImage": "./images/zeekr-7x/item_01.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 31 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-f4f53c4b",
@@ -3532,16 +3640,16 @@
       "category": "screen-film",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/6AnZ8Tsv3C",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_02.jpg",
+      "localImage": "./images/zeekr-7x/item_02.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "ฟิล์มกันรอย & หน้าจอ",
         "ขายดี 38 ชิ้น"
       ],
       "featured": true,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-1a100fad",
@@ -3554,16 +3662,16 @@
       "category": "floor-mat",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1LiJNcOwJG",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_03.jpg",
+      "localImage": "./images/zeekr-7x/item_03.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "พรมปูพื้น & ถาดท้าย",
         "ขายดี 50 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-8e2bb43b",
@@ -3576,16 +3684,16 @@
       "category": "sunshade",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1CvnBfzCG",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_04.jpg",
+      "localImage": "./images/zeekr-7x/item_04.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "ม่านบังแดด & หลังคา",
         "ขายดี 27 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-1758ee95",
@@ -3598,16 +3706,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1CvnCy4f2",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_05.jpg",
+      "localImage": "./images/zeekr-7x/item_05.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 438 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-3888fa9b",
@@ -3620,16 +3728,16 @@
       "category": "organizer",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/2VuGlp1Hd2",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_06.jpg",
+      "localImage": "./images/zeekr-7x/item_06.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "กล่องเก็บของ & คอนโซล",
         "ขายดี 110 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-bd40eec8",
@@ -3642,16 +3750,16 @@
       "category": "key-case",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/A00Hhcls2N",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_07.jpg",
+      "localImage": "./images/zeekr-7x/item_07.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "เคสกุญแจ & พวงมาลัย",
         "ขายดี 60 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-15324a6c",
@@ -3664,15 +3772,15 @@
       "category": "charger",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/1gL9mKUOEk",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_08.jpg",
+      "localImage": "./images/zeekr-7x/item_08.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "ที่วางมือถือ & ชาร์จ"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-4dac5119",
@@ -3685,16 +3793,16 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/LpmBtl1Wo",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_09.jpg",
+      "localImage": "./images/zeekr-7x/item_09.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 302 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
     },
     {
       "id": "zeekr-7x-e45a43e4",
@@ -3707,16 +3815,2536 @@
       "category": "accessories",
       "shop": "Shopee",
       "affiliateUrl": "https://s.shopee.co.th/3qPeML3jcX",
-      "imageUrl": "",
-      "localImage": "",
-      "source": "local+sheet",
+      "imageUrl": "./images/zeekr-7x/item_10.jpg",
+      "localImage": "./images/zeekr-7x/item_10.jpg",
+      "source": "local",
       "tags": [
         "Zeekr 7X",
         "อุปกรณ์เสริมอื่นๆ",
         "ขายดี 237 ชิ้น"
       ],
       "featured": false,
-      "posted": true
+      "posted": false
+    },
+    {
+      "id": "honda-civic-19525987",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "[JUSTMATE] HONDA พรมปูพื้นรถยนต์ CIVIC FE 2022 - 2026 e:HEV",
+      "price": 3572,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5frOF5tp8Q",
+      "imageUrl": "./images/honda-civic/item_01.jpg",
+      "localImage": "./images/honda-civic/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 2พัน+ ชิ้น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-9af27eee",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "ฟิล์มกันรอยหน้าจอ Honda Civic FE ปี 2022-ปัจจุบัน ผลิตตรงรุ่น RS /EL /EL+ /e:HEV [Anti Scratch Film] ฮอนด้า ซีวิค",
+      "price": 133,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2qXCru8bcP",
+      "imageUrl": "./images/honda-civic/item_02.jpg",
+      "localImage": "./images/honda-civic/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "ฟิล์มกันรอย & หน้าจอ",
+        "ขายดี 97 ชิ้น",
+        "ตรงรุ่น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-39e994a4",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "สําหรับ HONDA CIVIC FE 2022 - 2025 กล่องเก็บที่เท้าแขนถาด 11th Civic คอนโซล Stroage กล่อง Organizer พร้อมแผ่นกันลื่น",
+      "price": 197,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/6q3LdGs9JK",
+      "imageUrl": "./images/honda-civic/item_03.jpg",
+      "localImage": "./images/honda-civic/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 350 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-b6f261d6",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "Honda Mugen รถ Sun Visor แผ่นขยายหนังนิ่มม่านบังแดดรถยนต์แผ่นอุปกรณ์ตกแต่งภายในรถยนต์สําหรับ Honda Civic 11th 10th gen fe fk fd Fit ge HRV Jazz gk City Hatchback Odyssey CRV BRV WRV Mugen",
+      "price": 269,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8Ks9Q2nCgH",
+      "imageUrl": "./images/honda-civic/item_04.jpg",
+      "localImage": "./images/honda-civic/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "ม่านบังแดด & หลังคา",
+        "ขายดี 2 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-571c2dd5",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "เคสกุญแจรีโมทรถยนต์ อุปกรณ์เสริม สําหรับ Honda Civic CR-V HR-V VEZEL JAZZ Accord Jade Crider Odyssey Gen Vezel Freed Pilot FE ของแต่งรถยนต์ พวงกุญแจ",
+      "price": 286,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9pgxCofv8Q",
+      "imageUrl": "./images/honda-civic/item_05.jpg",
+      "localImage": "./images/honda-civic/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 81 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-3139bda7",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "สติกเกอร์ปุ่ม S+ Shift คอนโซลกลางรถ Honda Civic FE ปี 2021-ปัจจุบัน [ฮอนด้า ซีวิค เอฟอี]RACE GUARD",
+      "price": 83,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2BHW4k9nqK",
+      "imageUrl": "./images/honda-civic/item_06.jpg",
+      "localImage": "./images/honda-civic/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "กล่องเก็บของ & คอนโซล",
+        "ขายดี 18 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-df5eea99",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "Honda ฝาครอบเกียร์เบรกมือ หนัง ปลอกหนังหุ้มคันเกียร์รถยนต์ ที่ปรับระดับเกียร์ ฝาครอบ ปลอกหุ้มลูกบิดเบรกมือรถยนต์ สำหรับ Honda Civic 11th 10th gen fe fk fd Fit ge HRV Jazz gk City Hatchback Odyssey CRV BRV WRV Mugen",
+      "price": 95,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/60UEdnthqk",
+      "imageUrl": "./images/honda-civic/item_07.jpg",
+      "localImage": "./images/honda-civic/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 490 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-10e63d5d",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "AARON กรองแอร์ Honda City ปี08-19 City1.0 Jazz GE GK ปี08-19 HRV Freed Civic FC FK FE Brio Amaze Mobilio CRV Gen5 BRV",
+      "price": 105,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9fNX0YkZGa",
+      "imageUrl": "./images/honda-civic/item_08.jpg",
+      "localImage": "./images/honda-civic/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 130 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-334c2d9b",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "ผ้าคลุมรถยนต์ Civic FE/FC/FK/FB/FD ตรงรุ่น Silver Coat ทนแดด เนื้อผ้าไม่ละลาย ผ้าคลุมรถ HONDA CIVIC ฮอนด้า ซีวิค",
+      "price": 670,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/6Aneq8XE9e",
+      "imageUrl": "./images/honda-civic/item_09.jpg",
+      "localImage": "./images/honda-civic/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 111 ชิ้น",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "honda-civic-c51eba48",
+      "modelSlug": "honda-civic",
+      "modelName": "Honda Civic",
+      "title": "Denso กรองแอร์ Honda City ปี08-19 City 1.0 Turbo Jazz GE GK ปี08-19 HRV Freed Civic FC FK FE CRV Gen5 Brio Amaze Mobilio",
+      "price": 224,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3qPk3rEcXj",
+      "imageUrl": "./images/honda-civic/item_10.jpg",
+      "localImage": "./images/honda-civic/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "Honda Civic",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 510 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-0a8c6674",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "Toyota Corolla Cross คิ้วบันไดสแตนเลส สคลัพเพลท คิ้วกันรอยสแตนเลส กันกระแทก ครอบกันรอย (ส่งทันที)",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1gLG8T11FM",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-ef099772",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "【3ชิ้น/6ชิ้น】TOYOTA COROLLA CROSS 2020-2025 พรม พรมดักฝุ่น พรมปูพื้น พรมกันลื่น พรมในรถยนต์",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/6q3MHmQ8eW",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-efc08014",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "ฟิล์มกันรอยหน้าจอ TPU แบบใสสําหรับกันรอยสําหรับ Toyota Sharp Landa COROLLA CROSS Ralink COROLLA 22-23 BBA",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8VBaGt4yDY",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-8c3a1412",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "ถาดเก็บของคอนโซลกลาง เหมาะสำหรับ Toyota Corolla Cross/Corolla Altis 19 ถาดอเนกประสงค์ใส่ตรงช่องคอนโซลกลาง สำหรับเก็บของ",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3qPkiKLVUl",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "กล่องเก็บของ & คอนโซล"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-5fdbf691",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "Toyota ร่มกันแดดในรถ ม่านบังแดด กันUV ป้องกันแสงแดด สะท้อนแสงแดด ที่บังแดดในรถยนต์ Hilux Yaris Corolla Cross Fortuner",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3LTU7Mye46",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-1663db5a",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "ที่วาง ที่จับโทรศัพท์มือถือ TOYOTA COROLLA CROSS ,Altis",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "charger",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9V47SohHJd",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "ที่วางมือถือ & ชาร์จ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-5cf405ab",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "Corolla Cross 2022 คิ้วกระโปรงหลัง",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9ARH4E3Jj4",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-9eec01fc",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "New Toyota Cross 2023-2026 แผ่นกันหนูทึบ สำหรับ new Corolla cross toyota Cross แบบทึบ 2023-2026 กันหนูแบบทึบ (SH-02) 😎A😎",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/60UFIMTe6l",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-94b21003",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "แผ่นติดหลังเบาะกันรอย ตรงรุ่น Toyota Corolla Cross 2020-2027 แผ่นกันรอย กันรอยหลังเบาะ",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5Av8InG60Y",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "พรมปูพื้น & ถาดท้าย",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-corolla-cross-1fd145c3",
+      "modelSlug": "toyota-corolla-cross",
+      "modelName": "Toyota Corolla Cross",
+      "title": "Toyota Corolla Cross 2020-รุ่นปัจจุบัน Trunk B(เฉพาะถาดท้ายรถแบบB) ถาดท้ายรถ Toyota Corolla Cross พรม6D VIP Magic Carmat",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4fyrhta1GY",
+      "imageUrl": "",
+      "localImage": "",
+      "source": "local",
+      "tags": [
+        "Toyota Corolla Cross",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-bf848976",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "【สินค้าจาก GM】TOYOTA CAMRY 2002-2026 พรมปูพื้นรถยนต์ เข้ารูป พรม หนังพรีเมียม เข้ารูป ติดตั้งง่าย หนังพรีเมียม",
+      "price": 1650,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/gSiI3R65r",
+      "imageUrl": "./images/toyota-camry-hev/item_01.jpg",
+      "localImage": "./images/toyota-camry-hev/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 25 ชิ้น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-cef0231a",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "Sieece ฟิล์มกันรอยมือจับประตูรถยนต์ กันรอยมือจับประตูรถยนต์ สำหรับ Toyota Veloz CHR Yaris Altis Fortuner Vios Corolla Camry",
+      "price": 114,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7KzcEK12R1",
+      "imageUrl": "./images/toyota-camry-hev/item_02.jpg",
+      "localImage": "./images/toyota-camry-hev/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "ฟิล์มกันรอย & หน้าจอ",
+        "ขายดี 23 ชิ้น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-9f89587f",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "ถาดยางปูพื้น ยกขอบ เข้ารูป ตรงรุ่น Toyota Camry 2012-2018 (ACV50,51)",
+      "price": 795,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3qPk3uE1mw",
+      "imageUrl": "./images/toyota-camry-hev/item_03.jpg",
+      "localImage": "./images/toyota-camry-hev/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 238 ชิ้น",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-999ce3f3",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "ม่านบังแดดรถยนต์แบบพับได้ Toyota Corolla Avensis Yaris Rav4 Auris Hilux Prius Prado Camry 40 Celica Fortuner",
+      "price": 283,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7fcScy3UyT",
+      "imageUrl": "./images/toyota-camry-hev/item_04.jpg",
+      "localImage": "./images/toyota-camry-hev/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "ม่านบังแดด & หลังคา",
+        "ขายดี 5 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-d21e3f70",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "COD กุญแจรีโมท Toyota ที่ใส่กุญแจพับ เคสรีโมตกุญแจรถยนต์ แบบฝาพับ Toyota Vios Wish Altis Camry Commuter",
+      "price": 139,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8AYjDu1KRR",
+      "imageUrl": "./images/toyota-camry-hev/item_05.jpg",
+      "localImage": "./images/toyota-camry-hev/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 10พัน+ ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-c5cab7b6",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "Toyota GR เบาะรองแขนคอนโซลกลาง กระเป๋าหนัง PU หุ้มที่เท้าแขน รถคอนโซลกลางเบาะ กระเป๋าด้านข้าง กระเป๋าเก็บของ สำหรับ Toyota Prius Fortuner Corolla Cross CHR Camry Wish Vios Veloz Estima Sienta Yaris Ativ Altis Hilux Revo bZ4X Hiace",
+      "price": 222,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7pvspJ1MvT",
+      "imageUrl": "./images/toyota-camry-hev/item_06.jpg",
+      "localImage": "./images/toyota-camry-hev/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "กล่องเก็บของ & คอนโซล",
+        "ขายดี 84 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-701157b5",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "ฝาครอบก้านปัดน้ำฝน (G123) TOYOTA VIOS,YARIS,REVO,ALTIS,CAMRY,PRIUS,FORTUNER,CHR,SIENTA,WISH แบรนด์ S.PRY",
+      "price": 29,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4B2aSaaiSc",
+      "imageUrl": "./images/toyota-camry-hev/item_07.jpg",
+      "localImage": "./images/toyota-camry-hev/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "ของแต่งภายนอก & กันรอย",
+        "ขายดี 853 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-ffbc5dc3",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "MOTUS กรองแอร์ TOYOTA VIGO/REVO/Fortuner/Commuter/Altis/Camry/Yaris/Vios คาร์บอน กรองแอร์วีโก้ กรองแอร์รีโว่",
+      "price": 33,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5frOFMeV7N",
+      "imageUrl": "./images/toyota-camry-hev/item_08.jpg",
+      "localImage": "./images/toyota-camry-hev/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 3พัน+ ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-b42d0af6",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "กรองแอร์โตโยต้าคาร์บอนแท้ Yaris Vios Vigo Altis Fortuner Prius Camry Hiace Commuter กลองแอร์วีโก้ กรองแอร์ toyota vigo",
+      "price": 47,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2qXCsAOHLB",
+      "imageUrl": "./images/toyota-camry-hev/item_09.jpg",
+      "localImage": "./images/toyota-camry-hev/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 20 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-camry-hev-2a55ab45",
+      "modelSlug": "toyota-camry-hev",
+      "modelName": "Toyota Camry HEV",
+      "title": "ปลอกหุ้มพวงมาลัยหนังแท้ Toyota กันลื่น กันเหงื่อ นุ่มสูง ทนทาน ไม่ลื่นมือ สำหรับ Vios Hilux Yaris Camry Fortuner โตโยต้าทุกรุ่น ปลอกพวงมาลัยรถยนต์ อุปกรณ์แต่งรถ ติดตั้งง่าย คุณภาพดี ไม่หลุด",
+      "price": 373,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4qIHFqpj1M",
+      "imageUrl": "./images/toyota-camry-hev/item_10.jpg",
+      "localImage": "./images/toyota-camry-hev/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Camry HEV",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 247 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-68b388e2",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "HILUX TRAVO 2025 เบ้ากันรอย แบบกลม ครอบมือดึงประตู ดำเงา โลโก้ TRAVO E",
+      "price": 600,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9pgyQyVaGF",
+      "imageUrl": "./images/toyota-hilux-travo/item_01.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "อุปกรณ์เสริมอื่นๆ"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-8f7d50a3",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "เคสกุญแจรีโมทรถยนต์ Toyota Hilux Travo Hilux Revo GR Hilux Rocoo Fortuner GR Sport Legender Camry Innova Zenix alloy key case cover พวงกุญแจรถยนต์",
+      "price": 216,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/gSjWAULW3",
+      "imageUrl": "./images/toyota-hilux-travo/item_02.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 18 ชิ้น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-2da6f253",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "ตะแกรงกันหนู TOYOTA TRAVO กันหนู TRAVO กันหนูโตโยต้า ทราโว่ กันหนูช่องเเอร์ รถยนต์ Rat guard New Hilux Travo",
+      "price": 159,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5Av8sL6q5R",
+      "imageUrl": "./images/toyota-hilux-travo/item_03.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ของแต่งภายนอก & กันรอย",
+        "ขายดี 502 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-b49475e4",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "เบ้ารองมือเปิดประตูสีดำด้าน Hilux Travo 2025-2027 ถ้วยรองมือเปิดประตู toyota hilux travo matte black door handle insert",
+      "price": 320,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1qeguEsK4K",
+      "imageUrl": "./images/toyota-hilux-travo/item_04.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ของแต่งภายนอก & กันรอย",
+        "ขายดี 1 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-b6991001",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "ชายบันไดประตู TRAVO สีดำด้าน รถทราโว่ 4 ประตู กันลายประตูสีดำ hilux travo 2025-2027 scuff plate 4doors",
+      "price": 308,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1BP071xghO",
+      "imageUrl": "./images/toyota-hilux-travo/item_05.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ของแต่งภายนอก & กันรอย",
+        "ขายดี 43 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-e4aa628c",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "คิ้วล้ออ ทราโว่ TRAVO 2025-2027 คิ้ว​ล้อ​ hilux travo 2025-2027 ทุกรุ่น​ คิ้ว​โป่ง​ล้อ​ travo 2025-2027 fender flares",
+      "price": 4281,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/6q3MrWEEcH",
+      "imageUrl": "./images/toyota-hilux-travo/item_06.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ของแต่งภายนอก & กันรอย",
+        "ขายดี 8 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-0a955c96",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "*พร้อมส่ง* พรมปูพื้นรถยนต์ TOYOTA TRAVO 4ประตู ปี2025-2028 พรมTPE พรมรถยนต์ พรมกันน้ำ พรมกันลื่น Travo overland 4Trex",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9pgyRHN9Wl",
+      "imageUrl": "./images/toyota-hilux-travo/item_07.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-8e816c57",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "ม่านกันแดดรถยนต์ TOYOTA TRAVO OVERLAND ปี2025",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3VmuteFvKY",
+      "imageUrl": "./images/toyota-hilux-travo/item_08.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-cc5f39f5",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "ฟิล์มกันรอยหน้าจอรถ Toyota Hilux Travo รุ่น PREMIUM / OVERLAND ปี 2025 - ปัจจุบัน [ โตโยต้า ไฮลักซ์ ทราโว่ ] RACE GUARD",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7pvu3cMO8O",
+      "imageUrl": "./images/toyota-hilux-travo/item_09.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-99e01376",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "สําหรับ Toyota Hilux Travo / BEV 2026 2027 คอนโซลกลางรถคอนโซลกล่องเก็บ, ABS การปรับเปลี่ยนภายในถาด, Auto ตกแต่งภายในอะไหล่อุปกรณ์เสริม",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9V482ggNAh",
+      "imageUrl": "./images/toyota-hilux-travo/item_10.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "กล่องเก็บของ & คอนโซล"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-47849a01",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "ตะแกรงกันหนู TOYOTA TRAVO กันหนู TRAVO กันหนูโตโยต้า ทราโว่ กันหนูช่องเเอร์ รถยนต์ Rat guard New Hilux Travo",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1qeguc0M7N",
+      "imageUrl": "./images/toyota-hilux-travo/item_11.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_11.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-721e9780",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "คิ้วกันสาด รถยนต์ กันสาด สีดำเข้ม รุ่น4ประตู โตโยต้า ทราโว TOYOTA HILUX TRAVO Travo ปี 2026 2027 A ใส่รวมกันได้",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2BHXJEc8O0",
+      "imageUrl": "./images/toyota-hilux-travo/item_12.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_12.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-0ac04347",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "TRAVO 2ประตู แคป ตอนเดียว เบ้ากันรอยแบบกลม ครอบมือดึง เคฟล่า โลโก้ TRAVO",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7AgDGQrxCE",
+      "imageUrl": "./images/toyota-hilux-travo/item_13.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_13.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "อุปกรณ์เสริมอื่นๆ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "toyota-hilux-travo-f2c0f5fa",
+      "modelSlug": "toyota-hilux-travo",
+      "modelName": "Toyota Hilux Travo",
+      "title": "TOYOTA Hilux Travo Revo GR sport Fortuner Innova bZ4X Harrier Alphard ฝาครอบกุญแจ Camry Yaris Cross Wish Vellfire Hilux Rogue Land Cruiser Prado รถโปร่งใสกรณีกุญแจรีโมท",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/30qeImYHcl",
+      "imageUrl": "./images/toyota-hilux-travo/item_14.jpg",
+      "localImage": "./images/toyota-hilux-travo/item_14.jpg",
+      "source": "local",
+      "tags": [
+        "Toyota Hilux Travo",
+        "เคสกุญแจ & พวงมาลัย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-08c95bda",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "พรมคอนโซลหน้ารถ Ford Ranger 1998-2005 ฟอร์ด เรนเจอร์ คูเรีย พรมปูแผงหน้าปัด พรมหน้ารถ พรมคอนโซล พรม",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3g6L6B5AJt",
+      "imageUrl": "./images/ford-ranger-next-gen/item_01.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-a9ca8332",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "Ford ร่มกันแดดในรถ ม่านบังแดด กัน UV ป้องกันแสงแดด สะท้อนแสงแดด ที่บังแดดในรถยนต์ Ranger Raptor Everest Fiesta Focus STI",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/gSjWfcaJz",
+      "imageUrl": "./images/ford-ranger-next-gen/item_02.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-ea0f8cd7",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "iProtec ฟิล์มใสกันรอยหน้าจอคอนโซนรถยนต์ Nano Glass 9H สำหรับรถ Ford Ranger & Everest",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9KkhqbX9t9",
+      "imageUrl": "./images/ford-ranger-next-gen/item_03.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-36fb00f4",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "NASTA สําหรับ 2024 2025 2026 Ford Ranger คอนโซลกลางถาดสําหรับ Ranger อุปกรณ์เสริมที่วางแขนกล่องเก็บใส่ถาดสําหรับ Ranger XL, XLT, Lariat, Raptor Arm Rest Middle Organiz",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3qPlIVCzlV",
+      "imageUrl": "./images/ford-ranger-next-gen/item_04.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "กล่องเก็บของ & คอนโซล"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-00cbf8ed",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "เปิดท้ายกระบะ ถาดท้ายกระบะ เบ้าท้าย 1 ชิ้น ดำด้าน-โลโก้แดง ฟอร์ด แรนเจอร์ Ford Ranger 2012 - 2021 R",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/AKdF2SRush",
+      "imageUrl": "./images/ford-ranger-next-gen/item_05.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-bac0d34e",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "กันหนู 2 ชิ้น/ชุดFORD RANGER 2012-2021/RAPTOR /EVEREST เเผ่นปิดกันหนู แผ่นอุดกันหนู ตรงรุ่น",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/70Mn4L62H0",
+      "imageUrl": "./images/ford-ranger-next-gen/item_06.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "ของแต่งภายนอก & กันรอย",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-200cce6d",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "GTIOATO ที่วางโทรศัพท์รถยนต์ จับมือถือในรถยนต์ ที่ติดโทรศัพท์ในรถยนต์ ที่วางมือถือรถ ยึดโทรศัพท์ในรถ วางมือถือรถ ของแต่งรถ สำหรับ Ford Ranger Fiesta Everest Ecosport Transit Focus Explorer Mustang Mondeo Territory",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "charger",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8poRFiKqgC",
+      "imageUrl": "./images/ford-ranger-next-gen/item_07.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "ที่วางมือถือ & ชาร์จ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-cccd4457",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "ครอบไฟหน้า Ford Ranger 2012-2021 (V.3) รับประกัน 1 ปี (ครอบ ไฟหน้า Ranger , ครอบไฟหน้า Ranger XLT XL XLS XL+ )",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/BWSvnIaHY",
+      "imageUrl": "./images/ford-ranger-next-gen/item_08.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-65f7cbb7",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "ชายบันได สแตนเลส รุ่น2ประตู OPEN CAB Ford Ranger 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 R",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5Av8szKRr9",
+      "imageUrl": "./images/ford-ranger-next-gen/item_09.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-next-gen-a8d64174",
+      "modelSlug": "ford-ranger-next-gen",
+      "modelName": "Ford Ranger Next-Gen",
+      "title": "เบ้ากลม เบ้ากันรอย เบ้ารองมือเปิด ประตู ford ranger 2022 เบ้า กันรอย ประตู 2 ประตู สีดำด้าน matte black (Ranger)",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7AgDGfdRHH",
+      "imageUrl": "./images/ford-ranger-next-gen/item_10.jpg",
+      "localImage": "./images/ford-ranger-next-gen/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Next-Gen",
+        "อุปกรณ์เสริมอื่นๆ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-0457e91f",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "พรมหนังรถยนต์ สำหรับรถขับขวา Ford Ranger T6 / T7 / T8, Fiesta, Focus Hatchback, Raptor พรมรถยนต์ มือขวา พรมรถ พรมหนัง พรมปูพื้นรถ Pelapik Kereta พรมปูพื้นรถยนต์ พรม พรมหนังเข้ารูป",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7pvu4089jt",
+      "imageUrl": "./images/ford-ranger-raptor/item_01.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-0fca6520",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "Ford ร่มกันแดดในรถ ม่านบังแดด กัน UV ป้องกันแสงแดด สะท้อนแสงแดด ที่บังแดดในรถยนต์ Ranger Raptor Everest Fiesta Focus STI",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1BP07kx6ob",
+      "imageUrl": "./images/ford-ranger-raptor/item_02.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-8600ef49",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "ฟิล์มกันรอยหน้าจอรถยนต์ Ford Everest / Ranger / Raptor จอขนาด 7.7 นิ้ว",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7VJ3fOuzsS",
+      "imageUrl": "./images/ford-ranger-raptor/item_03.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-1f927830",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "NASTA คอนโซลกลางถาดที่เท้าแขนกล่องเก็บพร้อมถาดสําหรับ NEXT GEN FORD RANGER 2023 2024 RAPTOR WILDTRAK X SPORT XLT XLS XL",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4B2bhHYDrM",
+      "imageUrl": "./images/ford-ranger-raptor/item_04.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "กล่องเก็บของ & คอนโซล"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-66a010ad",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "กันหนู 2 ชิ้น/ชุดFORD RANGER 2012-2021/RAPTOR /EVEREST เเผ่นปิดกันหนู แผ่นอุดกันหนู ตรงรุ่น",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/40jBUzQTjc",
+      "imageUrl": "./images/ford-ranger-raptor/item_05.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "ของแต่งภายนอก & กันรอย",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-563eabc1",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "Ford วางโทรศัพท์ในรถยนต์ ยึดมือถือในรถยนต์ ที่จับมือถือ ติดได้ทุกที่ แท่นวางมือถือ ที่วาง ตั้งโทรศัพท์ สำหรับ Ford Ranger Raptor Everest Focus MK2 MK3 Mustang Escape Fiesta Ecosport",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "charger",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3qPlIgmDa3",
+      "imageUrl": "./images/ford-ranger-raptor/item_06.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "ที่วางมือถือ & ชาร์จ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-6bf4e677",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "กันสาด ford ranger raptor ตีตรา RAPTOR สำหรับ 4 ประตู ใส่ปี 2012 - 2021",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9Kkhqnx2bI",
+      "imageUrl": "./images/ford-ranger-raptor/item_07.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-62d3b757",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "เบ้ากลม เบ้ากันรอย เบ้ารองมือเปิด ประตู ford ranger 2022 เบ้า กันรอย ประตู 2 ประตู สีดำด้าน matte black (raptor)",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9ARHeW68ga",
+      "imageUrl": "./images/ford-ranger-raptor/item_08.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "อุปกรณ์เสริมอื่นๆ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "ford-ranger-raptor-5fce3f25",
+      "modelSlug": "ford-ranger-raptor",
+      "modelName": "Ford Ranger Raptor",
+      "title": "Ford เชลล์กุญแจรถ เคสกุญแจรถยนต์ กรณีกุญแจสมาร์ท พวงกุญแจ กระเป๋าใส่กุญแจรถยนต์ พวงกุญแจรถยนต์ ฝาคลุมกุญแจโลหะผสมสังกะสี หัวเข็มขัดป้องกันกุญแจ กรณีกุญแจ Ford Ranger Raptor Everest Focus MK2 MK3 Mustang Escape Fiesta Ecosport",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9V4838lhOF",
+      "imageUrl": "./images/ford-ranger-raptor/item_09.jpg",
+      "localImage": "./images/ford-ranger-raptor/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Ford Ranger Raptor",
+        "เคสกุญแจ & พวงมาลัย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "geely-riddara-rd6-76825123",
+      "modelSlug": "geely-riddara-rd6",
+      "modelName": "Geely Riddara RD6",
+      "title": "PU 6D พรมปูพื้นรถยนต์ RIDDARA RD6 2024-2029 พรมกันลื่น พรมกันนํ้า พรมรถยนต์",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1W1qWSbt0G",
+      "imageUrl": "./images/geely-riddara-rd6/item_01.jpg",
+      "localImage": "./images/geely-riddara-rd6/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Geely Riddara RD6",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "geely-riddara-rd6-d4db7092",
+      "modelSlug": "geely-riddara-rd6",
+      "modelName": "Geely Riddara RD6",
+      "title": "รถด้านข้างหน้าต่างบังแดดสําหรับ Geely Riddara RD6 Coolray รถป้องกันแสงแดดฉนวนกันความร้อนผ้าม่าน Visor ฝาครอบ",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7fcTrnbZrX",
+      "imageUrl": "./images/geely-riddara-rd6/item_02.jpg",
+      "localImage": "./images/geely-riddara-rd6/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Geely Riddara RD6",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "geely-riddara-rd6-99e3b738",
+      "modelSlug": "geely-riddara-rd6",
+      "modelName": "Geely Riddara RD6",
+      "title": "ฟิล์มกันรอยหน้าจอ Geely RIDDARA RD6 รุ่นปี 2025 - ปัจจุบัน จี่ลี่ ริดดารา อาร์ดี6",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7fcTro1q2t",
+      "imageUrl": "./images/geely-riddara-rd6/item_03.jpg",
+      "localImage": "./images/geely-riddara-rd6/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Geely Riddara RD6",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "geely-riddara-rd6-bf9f0989",
+      "modelSlug": "geely-riddara-rd6",
+      "modelName": "Geely Riddara RD6",
+      "title": "แผ่นกันหนู Geely RIDDARA RD6 RD 6 ตะแกรงกันหนู Riddara Ridara แผ่นสแตนเลสกันหนู",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/115ZvZV92C",
+      "imageUrl": "./images/geely-riddara-rd6/item_04.jpg",
+      "localImage": "./images/geely-riddara-rd6/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Geely Riddara RD6",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "geely-riddara-rd6-108e4eea",
+      "modelSlug": "geely-riddara-rd6",
+      "modelName": "Geely Riddara RD6",
+      "title": "กันสาด กันสาดประตู ดำทึบ รุ่น 4ประตู RD6 RIDDARA 2025 2026 ใส่ร่วมกันได้ A",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/70Mn4bl0Ui",
+      "imageUrl": "./images/geely-riddara-rd6/item_05.jpg",
+      "localImage": "./images/geely-riddara-rd6/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Geely Riddara RD6",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "geely-riddara-rd6-6ab87261",
+      "modelSlug": "geely-riddara-rd6",
+      "modelName": "Geely Riddara RD6",
+      "title": "เคสกุญแจเหมาะสำหรับ GEELY RIDDARA RD6 Radar TX4 พวงกุญแจ เคสป้องกันรอยกุญแจ",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5frPUAhdTQ",
+      "imageUrl": "./images/geely-riddara-rd6/item_06.jpg",
+      "localImage": "./images/geely-riddara-rd6/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Geely Riddara RD6",
+        "เคสกุญแจ & พวงมาลัย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-762cd1d1",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "คพรมปูคอนโซลหน้ารถ D-max 2002-2026 พรมปูคอนโซลหน้ารถ พรมคอนโซลหน้ายี่ห้อโตโยต้า พรมคอนโซลรถ",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8fV13HTSU4",
+      "imageUrl": "./images/isuzu-d-max/item_01.jpg",
+      "localImage": "./images/isuzu-d-max/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-29afd3c1",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "Isuzu Dmax รถหน้าต่างด้านข้าง Sun Shade แม่เหล็ก UV Protection ผ้าม่าน Sun Shield ฝาครอบสองด้านกระจกรถยนต์บังแดดสําหรับ Isuzu D Max D-Max Mu-x Mu x Trf อุปกรณ์เสริม",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/50bigY7P2b",
+      "imageUrl": "./images/isuzu-d-max/item_02.jpg",
+      "localImage": "./images/isuzu-d-max/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-2756f9da",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "NASTA Fit สําหรับ Isuzu D-MAX 2021-2023 คอนโซลกลางถาด Armrest กล่องเก็บอุปกรณ์ตกแต่งภายใน",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/qm9iu0vn4",
+      "imageUrl": "./images/isuzu-d-max/item_03.jpg",
+      "localImage": "./images/isuzu-d-max/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "กล่องเก็บของ & คอนโซล"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-8624856f",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "D-MAX CAB /4 ประตู 2020-ปัจจุบัน ชุดพรมปูพื้นรถยนต์ ถาดท้าย แผนกันรอยเบาะ MUX 2021-ปัจจุบัน",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/115ZvDLKh6",
+      "imageUrl": "./images/isuzu-d-max/item_04.jpg",
+      "localImage": "./images/isuzu-d-max/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-b6417e37",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "D-MAX CAB /4 ประตู 2020-ปัจจุบัน ชุดพรมปูพื้นรถยนต์ ถาดท้าย แผนกันรอยเบาะ MUX 2021-ปัจจุบัน",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/30qeIte7KW",
+      "imageUrl": "./images/isuzu-d-max/item_05.jpg",
+      "localImage": "./images/isuzu-d-max/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-4eb7070f",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "ตะแกรง กันหนู เข้ากรองอากาศ D-MAX ALL NEW 2020-2026แผ่นปิดกันหนู แผ่นอุดกันหนู ตรงรุ่น คุณภาพสูง ติดง่าย (SH-02) 😎A",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8KsAehh7P3",
+      "imageUrl": "./images/isuzu-d-max/item_06.jpg",
+      "localImage": "./images/isuzu-d-max/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "ของแต่งภายนอก & กันรอย",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-c9db3a5a",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "[พร้อมส่งใน24ชม🚗] คิ้วกันสาด D-MAX 20-24 คิ้วกันสาดประตู ISUZU D-MAX 2020-2024 ตรงรุ่น ใส่ร่วมกันได้",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7AgDGZP5aA",
+      "imageUrl": "./images/isuzu-d-max/item_07.jpg",
+      "localImage": "./images/isuzu-d-max/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "ของแต่งภายนอก & กันรอย",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-940320ac",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "ชายบันไดสแตนเลส/สคัพเพลท อีซูซุดีแมคซ์ 2012-2019 D-max 2012-2019 ชายบันไดสแตนเลส D-max 2012-2019",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5VXzHVunhA",
+      "imageUrl": "./images/isuzu-d-max/item_08.jpg",
+      "localImage": "./images/isuzu-d-max/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "isuzu-d-max-93c6afaf",
+      "modelSlug": "isuzu-d-max",
+      "modelName": "Isuzu D-Max",
+      "title": "เบ้ารองมือเปิด เบ้าประตู เบ้ากลม เบ้าดีแม็ค เบ้าdmax d-max 2012 - 2019 isuzu all new d-max เบ้ากันรอย ชุปเคฟล่าร์",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/9ARHeG3Wn5",
+      "imageUrl": "./images/isuzu-d-max/item_09.jpg",
+      "localImage": "./images/isuzu-d-max/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Isuzu D-Max",
+        "อุปกรณ์เสริมอื่นๆ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-f71b56b2",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "XMATE พรมปูพื้นรถยนต์ รุ่น MG IM5 ปี 2026 พรมรถยนต์ TPE 3D พรมเข้ารูป ตรงรุ่น ไร้กลิ่น",
+      "price": 1265,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/A00MP8b7PZ",
+      "imageUrl": "./images/mg-im5/item_01.jpg",
+      "localImage": "./images/mg-im5/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 13 ชิ้น",
+        "ตรงรุ่น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-d81acf7d",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "ฟิล์มกันรอยหน้าจอรถยนต์ สำหรับ MG IM5 / IM6 2025 จอล่าง (MG17) ฟิล์มขนาด 11.21นิ้ว - BLACKTech by ARCTIC (มี 8 เกรดให้เล",
+      "price": 715,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8Ks8Q5lb3Q",
+      "imageUrl": "./images/mg-im5/item_02.jpg",
+      "localImage": "./images/mg-im5/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "ฟิล์มกันรอย & หน้าจอ",
+        "ขายดี 2 ชิ้น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-4d4e2d82",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "Mg im5 พรมหนังไฮโซเข้ารูป6D7D ถาดหลังรถ แผ่นรองกระโปรงหลังรถ ป้องกันไม่ให้ตัวรถสกปรกสี ดํา/เทา",
+      "price": 1184,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5qAnRVtbtB",
+      "imageUrl": "./images/mg-im5/item_03.jpg",
+      "localImage": "./images/mg-im5/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 1 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-62fb68e6",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "ปลอกกุญแจ MG im6 KEYCHAIN KEY CASE พวงกุญแจรถ เคส MG IM6 IM5 EV NFC ปลอกกุญแจ",
+      "price": 152,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/907pDM8Vmg",
+      "imageUrl": "./images/mg-im5/item_04.jpg",
+      "localImage": "./images/mg-im5/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 37 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-23e5ab70",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "MG IM5 กล่องเก็บของหลังจอ คอนโซลกลาง ซิลิโคนกันรอยช่องชาร์จไร้สาย ที่ใส่ทิชชู จัดระเบียบภายในรถ ติดตั้งเองได้ง่าย",
+      "price": 402,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/80FI1XFQ8m",
+      "imageUrl": "./images/mg-im5/item_05.jpg",
+      "localImage": "./images/mg-im5/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "กล่องเก็บของ & คอนโซล",
+        "ขายดี 91 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-24054a6a",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "24/25 โมเดล MG IM6 เคสกุญแจ IM5 เอกสิทธิ์ 2025 โมเดลใหม่ L7 LS6 LS7 L6 IM6 การปรับเปลี่ยนเปลือกโลหะการ์ดแบบเต็มฝาครอบ",
+      "price": 488,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/qm7UNgzGM",
+      "imageUrl": "./images/mg-im5/item_06.jpg",
+      "localImage": "./images/mg-im5/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 8 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-c5a659fe",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "ฟิล์มกันรอยหน้าจอรถยนต์ MG IM5 รุ่นปี 2026 - ปัจจุบัน [ เอ็มจี ไอเอ็ม 5 ]RACE GUARD",
+      "price": 359,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/AAJmbY77YN",
+      "imageUrl": "./images/mg-im5/item_07.jpg",
+      "localImage": "./images/mg-im5/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "ฟิล์มกันรอย & หน้าจอ",
+        "ขายดี 11 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-a7ace85a",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "ปลอกกุญแจสมาร์ทคีย์ MG IM6 / LS6 รุ่นใหม่ สำหรับรถยนต์ไฟฟ้า พวงกุญแจรถ เคสกุญแจ MG IM6 IM5 EV",
+      "price": 127,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2LavHADzNj",
+      "imageUrl": "./images/mg-im5/item_08.jpg",
+      "localImage": "./images/mg-im5/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 11 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-a1b28399",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "🚚จัดส่งจากไทย🚚 เข็มขัดคลิป MG IM5/6 อุปกรณ์ปิดเสียงเข็มขัดนิรภัย ที่ซ่อน โลหะ",
+      "price": 39,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1W1oHdqMLE",
+      "imageUrl": "./images/mg-im5/item_09.jpg",
+      "localImage": "./images/mg-im5/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 18 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mg-im5-9f0924a5",
+      "modelSlug": "mg-im5",
+      "modelName": "MG IM5",
+      "title": "🇹🇭พร้อมส่งในไทย🇹🇭พวงกุญแจรถ เคสกุญแจ MG IM6 IM5 EV พร้อมสายห้อยครบชุด สีรมดำสุดเท่ๆ แข็งแรง ทนทาน",
+      "price": 295,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2gDlfnKuS9",
+      "imageUrl": "./images/mg-im5/item_10.jpg",
+      "localImage": "./images/mg-im5/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "MG IM5",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 23 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-7227240c",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "คพรมปูคอนโซลหน้ารถ Triton 2005-2022 พรมปูคอนโซลหน้ารถ พรมคอนโซลหน้ายี่ห้อโตโยต้า พรมคอนโซลรถ",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/BWSvpMAxn",
+      "imageUrl": "./images/mitsubishi-triton/item_01.jpg",
+      "localImage": "./images/mitsubishi-triton/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-28204719",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "Mitsubishi ร่มกันแดดในรถ ม่านบังแดด กันUV ป้องกันแสงแดด สะท้อนแสงแดด ที่บังแดดในรถยนต์ Xpander Triton Pajero Sport Cross",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4VfS5nQmgL",
+      "imageUrl": "./images/mitsubishi-triton/item_02.jpg",
+      "localImage": "./images/mitsubishi-triton/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "ม่านบังแดด & หลังคา"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-da3e9cec",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "ฟิล์มกันรอยหน้าจอ สำหรับ Mitsubishi Triton รุ่นปี 2024 - ปัจจุบัน",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/6Ang4rlSLb",
+      "imageUrl": "./images/mitsubishi-triton/item_03.jpg",
+      "localImage": "./images/mitsubishi-triton/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-999e3e21",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "[VCR] สําหรับถาดแดชบอร์ด Triton สําหรับกล่องเก็บของที่ซ่อนอยู่คอนโซลกลาง Triton",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/BWSvqTP1j",
+      "imageUrl": "./images/mitsubishi-triton/item_04.jpg",
+      "localImage": "./images/mitsubishi-triton/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "กล่องเก็บของ & คอนโซล"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-c56e21e3",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "แผ่นกันหนู กันงู กันสัตว์เล็ก ตะแกรงกันหนูเข้ารถยนต์ 4 จุด Pajero sport 2.4 และ Mitsubiishi triton 2.4งานสแตนเลส304",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4qIIUR2VDA",
+      "imageUrl": "./images/mitsubishi-triton/item_05.jpg",
+      "localImage": "./images/mitsubishi-triton/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-285dbbcb",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "ที่วางโทรศัพท์ในรถยนต์ จับมือถือรถยนต์ ที่ยึดโทรศัพท์ในรถยนต์ ที่วางโทรศัพท์ในรถ วางมือถือรถ สีดำ Mitsubishi Xpander attrage mirage outlander pajero sport Triton",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "charger",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4B2bhDWOwC",
+      "imageUrl": "./images/mitsubishi-triton/item_06.jpg",
+      "localImage": "./images/mitsubishi-triton/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "ที่วางมือถือ & ชาร์จ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-f502bc4d",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "ครอบเปิดท้าย กระบะ 2ชิ้น ดำด้าน-โลโก้แดง รุ่นมีกล้อง Triton2019 Triton2020 Triton2021 Triton2022 ใส่ร่วมกันได้ R",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5VXzHfm9g9",
+      "imageUrl": "./images/mitsubishi-triton/item_07.jpg",
+      "localImage": "./images/mitsubishi-triton/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-5d0571eb",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "ชายบันไดสแตนเลส/สคัพเพลทมิทซูบิชิ ไทรทัน mitsubishi TRITON 2019-2020 (รุ่นแคป/4ประตู ) ครอบชายล่าง",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "exterior",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5Av8t4E1q7",
+      "imageUrl": "./images/mitsubishi-triton/item_08.jpg",
+      "localImage": "./images/mitsubishi-triton/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "ของแต่งภายนอก & กันรอย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-affb9965",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "เบ้าถ้วยท้าย เบ้ากันรอย เบ้ารองมือ เบ้ามือเปิด เบ้าเปิดประตู Mitsubishi L200 Triton 2015-2017 โครเมี่ยม จำนวน 1 ชิ้น",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/AUwfEsL9dp",
+      "imageUrl": "./images/mitsubishi-triton/item_09.jpg",
+      "localImage": "./images/mitsubishi-triton/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "อุปกรณ์เสริมอื่นๆ"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "mitsubishi-triton-478293b3",
+      "modelSlug": "mitsubishi-triton",
+      "modelName": "Mitsubishi Triton",
+      "title": "Mitsubishi เชลล์กุญแจรถ เคสกุญแจรถยนต์ กรณีกุญแจสมาร์ท พวงกุญแจ กระเป๋าใส่กุญแจรถยนต์ พวงกุญแจรถยนต์ ฝาคลุมกุญแจโลหะผสมสังกะสี หัวเข็มขัดป้องกันกุญแจ กรณีกุญแจ Mitsubishi Lancer EX Triton Xforce Xpander Cross Attrage Mirage Outlander Pajero Sport ASX",
+      "price": null,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5LEZ5Nzea7",
+      "imageUrl": "./images/mitsubishi-triton/item_10.jpg",
+      "localImage": "./images/mitsubishi-triton/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "Mitsubishi Triton",
+        "เคสกุญแจ & พวงมาลัย"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-3dbc8669",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "In - Car Central Armrest กล่องเก็บสําหรับ Xpeng G9 คอนโซลกลางถาด Organizer คอนเทนเนอร์ Tidying อะไหล่อุปกรณ์เสริมอะไหล่",
+      "price": 369,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2VuMtmNBf7",
+      "imageUrl": "./images/xpeng-g9l/item_01.jpg",
+      "localImage": "./images/xpeng-g9l/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "พรมปูพื้น & ถาดท้าย"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-5feb919c",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "XPENG G3 G6 G9 X9 บังแดดรถหน้าต่างด้านหน้าบังแดดรถร่มบังแดดร่มผ้าม่านป้องกันรังสียูวีสําหรับ XPENG G3 G6 G9 X9",
+      "price": 291,
+      "originalPrice": null,
+      "discount": null,
+      "category": "sunshade",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4VfRHTJyue",
+      "imageUrl": "./images/xpeng-g9l/item_02.jpg",
+      "localImage": "./images/xpeng-g9l/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "ม่านบังแดด & หลังคา",
+        "ขายดี 1 ชิ้น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-96715d64",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "เหมาะสําหรับ 25 XPENG G6 MC เคสกุญแจ MONAM03 G6 G7 G9 P7+M03 peng มอเตอร์รถโลหะกรณีหัวเข็มขัด",
+      "price": 481,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/4LM15BJrte",
+      "imageUrl": "./images/xpeng-g9l/item_03.jpg",
+      "localImage": "./images/xpeng-g9l/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 19 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-de3bf075",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "ไร้สายชาร์จเสื่อซิลิโคนสําหรับ XPENG สําหรับ G9 2025 2026 คอนโซลกลาง Fit",
+      "price": 571,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/6VQVfBBHjS",
+      "imageUrl": "./images/xpeng-g9l/item_04.jpg",
+      "localImage": "./images/xpeng-g9l/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "กล่องเก็บของ & คอนโซล",
+        "ขายดี 1 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-b7f07e14",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "2025 สไตล์ใหม่ XPENG G6 MC 2025 ฝาครอบกุญแจ mona03 เฉพาะ p7 เปลือก g6i รถ g9 หัวเข็มขัด monam03 แพ็ค 25 รูปแบบ Pengg มอเตอร์ g6 ชาย",
+      "price": 481,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5frOffJcbS",
+      "imageUrl": "./images/xpeng-g9l/item_05.jpg",
+      "localImage": "./images/xpeng-g9l/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 49 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-b1e295de",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "Xcartoys拓意 1/64 XPENG P5 P7 G6 G9 X9 โมเดลรถ รถของเล่น สําหรับเด็กผู้ชาย ของขวัญวันเกิด ของเล่นเด็ก รถสะสม#peetyeee",
+      "price": 813,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5qAorzINRx",
+      "imageUrl": "./images/xpeng-g9l/item_06.jpg",
+      "localImage": "./images/xpeng-g9l/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 1 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-74cbf9eb",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "Xpeng 3D โลหะกีฬารถสติกเกอร์ Auto ภายในสเตอริโอ Decal Badge สําหรับ Xpeng G9 G6 P7i P5 G3i P7 Xiaopeng",
+      "price": 44,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/1W1pi2BRLv",
+      "imageUrl": "./images/xpeng-g9l/item_07.jpg",
+      "localImage": "./images/xpeng-g9l/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 7 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-3b7dd70b",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "เหมาะสําหรับ XPENG ฝาครอบกุญแจรถ X9 G6 p7/p5/g3/g3i/g9 หัวเข็มขัดกระเป๋า 25-26 การ์ดสไตล์ใหม่ NFC เคสป้องกัน",
+      "price": 402,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7AgCSSQEYf",
+      "imageUrl": "./images/xpeng-g9l/item_08.jpg",
+      "localImage": "./images/xpeng-g9l/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 8 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-g9l-b118989d",
+      "modelSlug": "xpeng-g9l",
+      "modelName": "XPENG G9L",
+      "title": "ฝาครอบเคสกุญแจการ์ด Xpeng X9 G6 P7+\\G6\\G9\\X9\\ที่ใส่การ์ด อุปกรณ์ป้องกันการ์ด NFC",
+      "price": 425,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/3LTTtQCvOy",
+      "imageUrl": "./images/xpeng-g9l/item_09.jpg",
+      "localImage": "./images/xpeng-g9l/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG G9L",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 6 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-8a71df1c",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "Xmate พรมปูพื้นรถยนต์ Xpeng L03 EV 2026-โฉมปัจจุบัน พรมรถยนต์ TPE 3D พรมเข้ารูป ตรงรุ่น ไร้กลิ่น แต่งรถ (ส่ง)",
+      "price": 1265,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/BWS7IxwmX",
+      "imageUrl": "./images/xpeng-l03/item_01.jpg",
+      "localImage": "./images/xpeng-l03/item_01.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 211 ชิ้น",
+        "ตรงรุ่น"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-2cf61d2f",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "XPENG L03 ฟิล์ม TPU สําหรับไฟหน้า | ป้องกันรอยขีดข่วนและสีเหลืองติดตั้งง่าย | อุปกรณ์ตกแต่งรถยนต์",
+      "price": 383,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/7pvtFPZ20Z",
+      "imageUrl": "./images/xpeng-l03/item_02.jpg",
+      "localImage": "./images/xpeng-l03/item_02.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "ฟิล์มกันรอย & หน้าจอ"
+      ],
+      "featured": true,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-c5d64f0e",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "ถาดหลังจอ ช่องเก็บของใต้เบาะ ช่องเก็บของหลุมใต้คอลโซลกลาง Xpeng L03 L05 2026-ปัจจุบัน",
+      "price": 309,
+      "originalPrice": null,
+      "discount": null,
+      "category": "floor-mat",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/8fV0Exe7KB",
+      "imageUrl": "./images/xpeng-l03/item_03.jpg",
+      "localImage": "./images/xpeng-l03/item_03.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "พรมปูพื้น & ถาดท้าย",
+        "ขายดี 244 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-92d457ca",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "เคส TPU พร้อมห่วงคล้อง หุ้มกุญแจรีโมทรถยนต์ XPENG L03, L05 น้ำหนักเบา",
+      "price": 169,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5LEYGrotoI",
+      "imageUrl": "./images/xpeng-l03/item_04.jpg",
+      "localImage": "./images/xpeng-l03/item_04.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 45 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-7df395e2",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "Xmate อุปกรณ์จัดระเบียบคอนโซลรถยนต์ รุ่น XPENG L03 ปี 2026 - โฉมปัจจุบัน",
+      "price": 295,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/2qXDIISk2C",
+      "imageUrl": "./images/xpeng-l03/item_05.jpg",
+      "localImage": "./images/xpeng-l03/item_05.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "กล่องเก็บของ & คอนโซล",
+        "ขายดี 6 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-35bbc3b9",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "ที่วางแก้วซิลิโคน ชาร์จไร้สาย แผ่นรองคอนโซลกลาง Xpeng MONA L03 สีเทาอวกาศ กันรอย แต่งภายใน",
+      "price": 349,
+      "originalPrice": null,
+      "discount": null,
+      "category": "organizer",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/A00NpUAsx4",
+      "imageUrl": "./images/xpeng-l03/item_06.jpg",
+      "localImage": "./images/xpeng-l03/item_06.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "กล่องเก็บของ & คอนโซล",
+        "ขายดี 3 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-1512ff58",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "🚚จัดส่งจากไทย🚚อุปกรณ์ปิดเสียงเข็มขัดนิรภัย XPENG G6/X9/L03/L05/G9L ที่ซ่อน เข็มขัดคลิป โลหะ",
+      "price": 39,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/30qdUdfnwC",
+      "imageUrl": "./images/xpeng-l03/item_07.jpg",
+      "localImage": "./images/xpeng-l03/item_07.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 2พัน+ ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-3cc6f499",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "Autodew Xpeng L03 2026-ปัจจุบัน ฟิล์มกันรอยภายใน หน้าจอ ฟิล์มตรงรุ่น แถมฟรี อุปกรณ์ติดหน้าจอ",
+      "price": 150,
+      "originalPrice": null,
+      "discount": null,
+      "category": "screen-film",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/AAJo1ona9C",
+      "imageUrl": "./images/xpeng-l03/item_08.jpg",
+      "localImage": "./images/xpeng-l03/item_08.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "ฟิล์มกันรอย & หน้าจอ",
+        "ขายดี 709 ชิ้น",
+        "ตรงรุ่น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-e29526fc",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "ช่องเก็บของที่พักแขน ช่องเก็บของใต้คอลโซลกลาง ซิลโคน รองแก้ว Xpeng L03 L05 2026-ปัจจุบัน",
+      "price": 269,
+      "originalPrice": null,
+      "discount": null,
+      "category": "accessories",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5LEYGwjIvo",
+      "imageUrl": "./images/xpeng-l03/item_09.jpg",
+      "localImage": "./images/xpeng-l03/item_09.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "อุปกรณ์เสริมอื่นๆ",
+        "ขายดี 378 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
+    },
+    {
+      "id": "xpeng-l03-2aaad227",
+      "modelSlug": "xpeng-l03",
+      "modelName": "XPENG L03",
+      "title": "ZENITH เคสกุญแจ เคสรีโมท เคสใสดำ TPU เรียบหรู Xpeng L03 L05 2026-ปัจจุบัน",
+      "price": 89,
+      "originalPrice": null,
+      "discount": null,
+      "category": "key-case",
+      "shop": "Shopee",
+      "affiliateUrl": "https://s.shopee.co.th/5Av84eJLKM",
+      "imageUrl": "./images/xpeng-l03/item_10.jpg",
+      "localImage": "./images/xpeng-l03/item_10.jpg",
+      "source": "local",
+      "tags": [
+        "XPENG L03",
+        "เคสกุญแจ & พวงมาลัย",
+        "ขายดี 335 ชิ้น"
+      ],
+      "featured": false,
+      "posted": false
     }
   ]
 }

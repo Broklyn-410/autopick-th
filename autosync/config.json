@@ -1,0 +1,88 @@
+{
+  "sourceDir": "X:\\FACEBOOK PROJECT2",
+  "projectRoot": "X:\\WEBPAGE",
+  "checkIntervalMinutes": 5,
+  "debounceMinutes": 15,
+  "dryRun": false,
+  "skipSheetsInDryRun": true,
+  "enableGitPush": false,
+  "cloudflareProjectName": "autoselect-th",
+  "cloudflareBranch": "main",
+  "productionUrl": "https://autoselect-th.pages.dev",
+  "dailyDeployBudget": 5,
+  "monthlyDeployBudget": 60,
+  "maxRetries": 3,
+  "retryBackoffSeconds": [
+    30,
+    120,
+    300
+  ],
+  "lockStaleMinutes": 30,
+  "relevantFolders": [
+    "Avatr 07",
+    "BYD Sealion 7",
+    "Corolla Cross",
+    "CX-6e",
+    "Deepal S05",
+    "Deepal S07",
+    "Denza D9",
+    "Ford Ranger Next-Gen",
+    "Ford Ranger Raptor",
+    "GAC Aion V",
+    "Geely EX5",
+    "Geely Riddara RD6",
+    "Honda Civic",
+    "Isuzu D-Max",
+    "KIA EV5",
+    "MG IM5",
+    "MG IM6",
+    "Mitsubishi Triton",
+    "Mitsubishi XForce HEV",
+    "OMODA C5 EV",
+    "Tesla",
+    "Toyota Camry HEV",
+    "Toyota Hilux Travo",
+    "XPENG G6",
+    "XPENG G9L",
+    "XPENG L03",
+    "Yaris Cross",
+    "Zeekr 7X"
+  ],
+  "relevantRootJsonPatterns": [
+    "*_extracomm.json",
+    "cx6e_strict.json"
+  ],
+  "excludedDirNames": [
+    "logs",
+    "__pycache__",
+    ".agents",
+    ".git",
+    "node_modules"
+  ],
+  "excludedExtensions": [
+    ".tmp",
+    ".part",
+    ".partial",
+    ".crdownload",
+    ".log",
+    ".bak",
+    ".lock",
+    ".pyc",
+    ".bat"
+  ],
+  "validImageExtensions": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".webp"
+  ],
+  "validDataExtensions": [
+    ".json",
+    ".txt"
+  ],
+  "allowedAffiliateHosts": [
+    "s.shopee.co.th",
+    "shopee.co.th",
+    "shope.ee"
+  ]
+}
