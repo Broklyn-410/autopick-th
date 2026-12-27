@@ -719,17 +719,41 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
     for spec in MODEL_SPECS:
         slug = spec["slug"]
         model_name = spec["name"]
-        model_folder = source_root / spec["folder"]
+        # Determine exact module folder inside X:\FACEBOOK PROJECT2 (strict 1-to-1)
+        module_id = "automotive"
+        module_folder = "Automotive"
+        if spec.get("category") in ("Pickup", "EV Pickup"):
+            module_id = "pickup-4x4"
+            module_folder = "Pickup & 4x4"
+        candidate_new = source_root / module_folder / spec["folder"]
+        candidate_old = source_root / spec["folder"]
+        model_folder = candidate_new if candidate_new.exists() else candidate_old
+        # If folder actually sits in Automotive or Pickup & 4x4, detect it explicitly
+        if model_folder.parent.name == "Pickup & 4x4":
+            module_id = "pickup-4x4"
+        elif model_folder.parent.name == "Automotive":
+            module_id = "automotive"
+
         model_img_dir = IMAGES_DIR / slug
         posted = is_model_posted(spec.get("sheet_aliases", []), posted_map)
 
         # Gather candidate product items from TXT and JSON sources
         by_url: dict[str, dict[str, Any]] = {}
 
-        txt_items = parse_txt_products(source_root / spec["txt_file"]) if spec.get("txt_file") else []
+        txt_items: list[dict[str, Any]] = []
+        if spec.get("txt_file"):
+            txt_path_new = model_folder / Path(spec["txt_file"]).name
+            txt_path_old = source_root / spec["txt_file"]
+            txt_path = txt_path_new if txt_path_new.exists() else txt_path_old
+            txt_items = parse_txt_products(txt_path)
+
         json_items: list[dict[str, Any]] = []
         for jf in spec.get("json_files", []):
-            json_items.extend(load_json_products(source_root / jf, source_root, model_folder))
+            jf_name = Path(jf).name
+            jf_new = model_folder / jf_name
+            jf_old = source_root / jf
+            jf_path = jf_new if jf_new.exists() else jf_old
+            json_items.extend(load_json_products(jf_path, source_root, model_folder))
 
         if spec.get("txt_preferred"):
             # Curated TXT list defines the model's exact product set; enrich with JSON data
@@ -798,6 +822,7 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
                 "id": pid,
                 "modelSlug": slug,
                 "modelName": model_name,
+                "module": module_id,
                 "title": it["title"],
                 "price": it.get("price"),
                 "originalPrice": None,
@@ -828,7 +853,7 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
 
         # Optimize cover image for the model
         cover_rel = ""
-        cover_src = find_cover_image(model_folder)
+        cover_src = find_cover_image(model_folder, banner_mode="payday")
         if cover_src:
             cover_dst = model_img_dir / "cover.jpg"
             if optimize_image(cover_src, cover_dst, MAX_COVER_IMG_DIM, COVER_JPEG_QUALITY, seen_img_hashes):
@@ -848,6 +873,7 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
             "name": model_name,
             "brand": spec["brand"],
             "category": spec["category"],
+            "module": module_id,
             "image": cover_rel,
             "productCount": len(model_products),
         })

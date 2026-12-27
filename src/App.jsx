@@ -112,13 +112,10 @@ export default function App() {
     return counts;
   }, [allProducts, modelBySlug]);
 
-  const visibleModels = useMemo(() => {
-    if (activeModule.matchType === 'all') return models;
-    if (activeModule.matchType === 'ev' || activeModule.matchType === 'pickup') {
-      return models.filter((m) => modelMatchesModule(m, activeModule));
-    }
-    return [];
-  }, [models, activeModule]);
+  const visibleModels = useMemo(
+    () => models.filter((m) => modelMatchesModule(m, activeModule)),
+    [models, activeModule]
+  );
 
   const activeModel = useMemo(
     () => models.find((m) => m.slug === activeModelSlug) || null,

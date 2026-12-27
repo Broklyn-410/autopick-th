@@ -70,6 +70,7 @@ export function normalizeCatalog(raw) {
         tags: Array.isArray(p.tags)
           ? p.tags.map((t) => String(t).trim()).filter(Boolean)
           : [],
+        module: String(p.module || 'automotive').trim(),
         featured: Boolean(p.featured),
         posted: Boolean(p.posted),
       };
@@ -90,6 +91,7 @@ export function normalizeCatalog(raw) {
       brand: String(m.brand || '').trim(),
       category: String(m.category || '').trim(),
       image: resolveAssetUrl(m.image),
+      module: String(m.module || 'automotive').trim(),
       productCount:
         typeof m.productCount === 'number' && m.productCount >= 0
           ? m.productCount
