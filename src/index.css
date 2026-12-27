@@ -32,3 +32,65 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@keyframes neonBorderFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.neon-rainbow-wrap {
+  position: relative;
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    90deg,
+    #ff0080,
+    #ff8c00,
+    #bef200,
+    #00f5a0,
+    #00d9f5,
+    #a855f7,
+    #ff0080
+  );
+  background-size: 300% 300%;
+  animation: neonBorderFlow 3.5s linear infinite;
+  box-shadow:
+    0 0 12px rgba(0, 217, 245, 0.35),
+    0 0 22px rgba(190, 242, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.neon-rainbow-wrap:hover {
+  transform: translateY(-1px) scale(1.02);
+  box-shadow:
+    0 0 18px rgba(255, 0, 128, 0.5),
+    0 0 28px rgba(0, 217, 245, 0.45),
+    0 0 36px rgba(190, 242, 0, 0.35);
+}
+
+.neon-rainbow-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background: #0a0a0d;
+  padding: 0.5rem 1rem;
+  color: #f4f4f5;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.neon-rainbow-wrap:hover .neon-rainbow-inner {
+  background: #14141a;
+  color: #ffffff;
+}
