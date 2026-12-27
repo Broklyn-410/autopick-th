@@ -352,6 +352,8 @@ export default function App() {
               {/* All 11 Modules Visual Showcase (so visitors immediately see all categories on arrival) */}
               {!activeModelSlug && !searchQuery.trim() && activeModule.id === 'automotive' && (
                 <CategoryShowcase
+                  products={allProducts}
+                  modelBySlug={modelBySlug}
                   countsByModule={countsByModule}
                   onSelectModule={handleSelectModule}
                 />
