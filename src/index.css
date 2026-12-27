@@ -94,3 +94,43 @@
   background: #14141a;
   color: #ffffff;
 }
+
+/* Glowing Lime-Green Gradient Frame for Category Sidebar Module */
+@keyframes limeBorderFlow {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+.lime-gradient-frame {
+  padding: 2px;
+  border-radius: 24px;
+  background: linear-gradient(
+    180deg,
+    #bef200,
+    #4ade80,
+    #10b981,
+    #84cc16,
+    #bef200
+  );
+  background-size: 200% 200%;
+  animation: limeBorderFlow 5s ease-in-out infinite;
+  box-shadow:
+    0 0 18px rgba(132, 204, 22, 0.28),
+    0 12px 32px -12px rgba(0, 0, 0, 0.55);
+}
+
+.lime-gradient-frame-mobile {
+  padding: 1.5px;
+  border-radius: 17.5px;
+  background: linear-gradient(90deg, #bef200, #4ade80, #10b981, #bef200);
+  background-size: 200% 200%;
+  animation: neonBorderFlow 5s linear infinite;
+  box-shadow: 0 0 12px rgba(132, 204, 22, 0.22);
+}
