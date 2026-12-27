@@ -336,6 +336,30 @@ MODEL_SPECS: list[dict[str, Any]] = [
         "txt_file": "XPENG L03/XPENG L03.txt",
         "sheet_aliases": ["xpeng l03", "l03"],
     },
+    {
+        "slug": "deepal-l05",
+        "name": "L05",
+        "brand": "Deepal",
+        "category": "EV Sedan",
+        "folder": "L05",
+        "json_files": ["L05_extracomm.json"],
+        "txt_file": "L05/L05.txt",
+        "sheet_aliases": ["l05", "deepal l05"],
+    },
+]
+
+# Standalone lifestyle / accessory module folders (strict 1-to-1 with sidebar modules)
+MODULE_SPECS: list[dict[str, Any]] = [
+    {"module": "ev-gadgets", "slug": "ev-gadgets", "name": "EV Gadgets", "folder": "EV Gadgets"},
+    {"module": "camping", "slug": "camping-outdoor", "name": "Camping & Outdoor", "folder": "Camping & Outdoor"},
+    {"module": "car-care", "slug": "car-care-detailing", "name": "Car Care & Detailing", "folder": "Car Care & Detailing"},
+    {"module": "smart-car", "slug": "smart-car", "name": "Smart Car", "folder": "Smart Car"},
+    {"module": "road-trip", "slug": "road-trip-emergency", "name": "Road Trip & Emergency", "folder": "Road Trip & Emergency"},
+    {"module": "diy-garage", "slug": "diy-garage", "name": "DIY & Garage", "folder": "DIY & Garage"},
+    {"module": "pet-travel", "slug": "pet-travel", "name": "Pet Travel", "folder": "Pet Travel"},
+    {"module": "family-kids", "slug": "family-kids", "name": "Family & Kids", "folder": "Family & Kids"},
+    {"module": "car-lifestyle", "slug": "car-lifestyle", "name": "Car Lifestyle", "folder": "Car Lifestyle"},
+    {"module": "pickup-4x4", "slug": "pickup-4x4-general", "name": "Pickup & 4x4 Universal", "folder": "Pickup & 4x4"},
 ]
 
 # Normalized storefront categories
@@ -878,6 +902,113 @@ def sync(source_root: Path, skip_sheets: bool = False) -> None:
             "productCount": len(model_products),
         })
         all_products.extend(model_products)
+
+    # ── Sync standalone lifestyle / accessory module folders (strict 1-to-1) ──
+    for mspec in MODULE_SPECS:
+        mod_id = mspec["module"]
+        mod_slug = mspec["slug"]
+        mod_name = mspec["name"]
+        mod_folder = source_root / mspec["folder"]
+        if not mod_folder.exists():
+            continue
+
+        mod_img_dir = IMAGES_DIR / mod_slug
+        images_sub = mod_folder / "images"
+        available_imgs = (
+            sorted(
+                p for p in images_sub.iterdir()
+                if p.is_file() and p.suffix.lower() in VALID_IMG_EXTS and p.stat().st_size >= MIN_IMAGE_BYTES
+            )
+            if images_sub.exists()
+            else []
+        )
+
+        by_url: dict[str, dict[str, Any]] = {}
+
+        # Load any root *_extracomm.json inside the module folder
+        for jf in sorted(mod_folder.glob("*.json")):
+            if "survey" in jf.name.lower():
+                continue
+            try:
+                raw_list = json.loads(jf.read_text(encoding="utf-8-sig"))
+                if isinstance(raw_list, list):
+                    for idx, item in enumerate(raw_list):
+                        if not isinstance(item, dict):
+                            continue
+                        url = str(item.get("affiliate_link") or item.get("affiliateUrl") or item.get("link") or item.get("url") or "").strip()
+                        if not url.startswith("http"):
+                            continue
+                        title = str(item.get("title") or item.get("label") or mod_name).strip()
+                        img_file = str(item.get("image_file") or item.get("image") or "").strip()
+                        img_src = None
+                        if img_file and (images_sub / img_file).exists():
+                            img_src = images_sub / img_file
+                        elif idx < len(available_imgs):
+                            img_src = available_imgs[idx]
+                        price_val = parse_price(item.get("price")) if "parse_price" in globals() else None
+                        by_url[url] = {
+                            "title": title,
+                            "affiliate_url": url,
+                            "price": price_val,
+                            "discount": None,
+                            "category_hint": str(item.get("label") or mod_name),
+                            "raw_text": title,
+                            "local_image_src": img_src,
+                        }
+            except Exception as exc:
+                print(f"[warn] Module JSON parse error {jf}: {exc}", file=sys.stderr)
+
+        # Supplement with all .txt files directly inside the module folder
+        for tf in sorted(mod_folder.glob("*.txt")):
+            parsed_txt = parse_txt_products(tf)
+            for idx, it in enumerate(parsed_txt):
+                url = it["affiliate_url"]
+                if url not in by_url:
+                    if it.get("local_image_src") is None and idx < len(available_imgs):
+                        it["local_image_src"] = available_imgs[idx]
+                    by_url[url] = it
+                elif by_url[url].get("local_image_src") is None and it.get("local_image_src") is not None:
+                    by_url[url]["local_image_src"] = it["local_image_src"]
+
+        img_counter = 0
+        for url, it in by_url.items():
+            if url in seen_global_urls:
+                continue
+            seen_global_urls.add(url)
+
+            local_rel = ""
+            src_img = it.get("local_image_src")
+            if isinstance(src_img, Path) and src_img.exists():
+                img_counter += 1
+                out_name = f"item_{img_counter:02d}.jpg"
+                out_path = mod_img_dir / out_name
+                if optimize_image(src_img, out_path, MAX_PRODUCT_IMG_DIM, PRODUCT_JPEG_QUALITY, seen_img_hashes):
+                    local_rel = f"./images/{mod_slug}/{out_name}"
+                    total_images_saved += 1
+                    total_image_bytes += out_path.stat().st_size
+
+            pid = make_product_id(mod_slug, url)
+            combined_text = f"{it.get('category_hint', '')} {it.get('title', '')}"
+            cat_id = classify_category(combined_text)
+            all_products.append({
+                "id": pid,
+                "modelSlug": mod_slug,
+                "modelName": mod_name,
+                "module": mod_id,
+                "title": it["title"],
+                "price": it.get("price"),
+                "originalPrice": None,
+                "discount": it.get("discount"),
+                "category": cat_id,
+                "shop": detect_shop(url),
+                "affiliateUrl": url,
+                "imageUrl": local_rel,
+                "localImage": local_rel,
+                "source": "local",
+                "tags": [mod_name],
+                "featured": False,
+                "posted": False,
+            })
 
     # Sort models by product count desc then name
     models_out.sort(key=lambda m: (-m["productCount"], m["name"]))
