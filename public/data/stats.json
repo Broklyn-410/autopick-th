@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:45:06Z",
+  "updatedAt": "2026-12-27T03:28:55Z",
   "totalModels": 28,
   "totalProducts": 277,
   "totalCategories": 9,
@@ -7,8 +7,8 @@
   "productsWithPrice": 215,
   "featuredProducts": 56,
   "postedProducts": 0,
-  "totalImageFiles": 279,
-  "totalImagesMB": 20.62,
+  "totalImageFiles": 285,
+  "totalImagesMB": 21.32,
   "productsByCategory": {
     "floor-mat": 56,
     "screen-film": 34,

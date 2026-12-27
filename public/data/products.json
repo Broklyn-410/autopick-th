@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:45:06Z",
+  "updatedAt": "2026-12-27T03:28:55Z",
   "models": [
     {
       "id": "geely-ex5",
@@ -16,7 +16,7 @@
       "name": "Toyota Hilux Travo",
       "brand": "Toyota",
       "category": "Pickup",
-      "image": "./images/toyota-hilux-travo/item_01.jpg",
+      "image": "./images/toyota-hilux-travo/cover.jpg",
       "productCount": 14
     },
     {
@@ -70,7 +70,7 @@
       "name": "Ford Ranger Next-Gen",
       "brand": "Ford",
       "category": "Pickup",
-      "image": "./images/ford-ranger-next-gen/item_01.jpg",
+      "image": "./images/ford-ranger-next-gen/cover.jpg",
       "productCount": 10
     },
     {
@@ -124,7 +124,7 @@
       "name": "Mitsubishi Triton",
       "brand": "Mitsubishi",
       "category": "Pickup",
-      "image": "./images/mitsubishi-triton/item_01.jpg",
+      "image": "./images/mitsubishi-triton/cover.jpg",
       "productCount": 10
     },
     {
@@ -214,7 +214,7 @@
       "name": "Ford Ranger Raptor",
       "brand": "Ford",
       "category": "Pickup",
-      "image": "./images/ford-ranger-raptor/item_01.jpg",
+      "image": "./images/ford-ranger-raptor/cover.jpg",
       "productCount": 9
     },
     {
@@ -223,7 +223,7 @@
       "name": "Isuzu D-Max",
       "brand": "Isuzu",
       "category": "Pickup",
-      "image": "./images/isuzu-d-max/item_01.jpg",
+      "image": "./images/isuzu-d-max/cover.jpg",
       "productCount": 9
     },
     {
@@ -241,7 +241,7 @@
       "name": "Geely Riddara RD6",
       "brand": "Geely",
       "category": "EV Pickup",
-      "image": "./images/geely-riddara-rd6/item_01.jpg",
+      "image": "./images/geely-riddara-rd6/cover.jpg",
       "productCount": 6
     },
     {

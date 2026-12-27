@@ -579,8 +579,8 @@ def optimize_image(src: Path, dst: Path, max_dim: int, quality: int, seen_hashes
         return True
 
 
-def find_cover_image(model_folder: Path) -> Path | None:
-    """Pick the best showcase / payday cover image inside a car model folder."""
+def find_cover_image(model_folder: Path, banner_mode: str = "payday") -> Path | None:
+    """Pick the best cover image respecting banner_mode ('payday' or 'normal')."""
     if not model_folder.exists():
         return None
     candidates = [
@@ -590,17 +590,35 @@ def find_cover_image(model_folder: Path) -> Path | None:
     if not candidates:
         return None
 
+    mode = (banner_mode or "payday").strip().lower()
+
     def score(p: Path) -> int:
         name = p.name.lower()
-        if "showcase" in name:
-            return 100
-        if "chatgpt image" in name:
-            return 90
-        if "payday" in name or "promo" in name:
-            return 80
-        return 10
+        is_payday = "payday" in name or "promo" in name
+        is_normal = "normal" in name
+        if mode == "payday":
+            if is_payday:
+                return 200
+            if "showcase" in name:
+                return 120
+            if is_normal:
+                return 90
+            if "chatgpt image" in name:
+                return 70
+            return 10
+        else:
+            # mode == "normal"
+            if is_normal:
+                return 200
+            if not is_payday and "showcase" in name:
+                return 140
+            if not is_payday and "chatgpt image" in name:
+                return 100
+            if not is_payday:
+                return 80
+            return 10
 
-    candidates.sort(key=lambda p: (score(p), p.stat().st_size), reverse=True)
+    candidates.sort(key=lambda p: (score(p), p.stat().st_mtime), reverse=True)
     return candidates[0]
 
 

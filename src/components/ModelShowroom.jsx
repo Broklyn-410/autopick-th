@@ -28,7 +28,7 @@ export default function ModelShowroom({
     <section
       ref={sectionRef}
       id="models"
-      className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12"
+      className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8"
     >
       {/* Section Header */}
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
