@@ -36,28 +36,6 @@ export default function Header({
           </div>
         </button>
 
-        {/* Desktop Search */}
-        <div className="relative hidden flex-1 max-w-md md:block">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => onSearchChange(e.target.value)}
-            placeholder="ค้นหารุ่นรถ ชื่อสินค้า หรือหมวดหมู่..."
-            className="w-full rounded-full border border-zinc-700/90 bg-zinc-900/90 py-2 pl-10 pr-9 text-sm text-white placeholder-zinc-400 transition focus:border-lime-400 focus:bg-zinc-900 focus:outline-none focus:ring-2 focus:ring-lime-400/25"
-          />
-          {searchQuery && (
-            <button
-              type="button"
-              onClick={() => onSearchChange('')}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 text-zinc-400 transition hover:bg-zinc-800 hover:text-white"
-              aria-label="ล้างคำค้นหา"
-            >
-              <X className="h-3.5 w-3.5" />
-            </button>
-          )}
-        </div>
-
         {/* Quick Navigation Button */}
         <div className="flex shrink-0 items-center gap-2">
           <button
@@ -72,30 +50,6 @@ export default function Header({
             <LayoutGrid className="h-4 w-4" />
             <span>เลือกรุ่นรถ</span>
           </button>
-        </div>
-      </div>
-
-      {/* Mobile Search Bar */}
-      <div className="border-t border-zinc-800/80 px-4 py-2 md:hidden">
-        <div className="relative">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => onSearchChange(e.target.value)}
-            placeholder="ค้นหารุ่นรถ เช่น BYD, Deepal, พรม..."
-            className="w-full rounded-full border border-zinc-700/90 bg-zinc-900/90 py-2 pl-10 pr-9 text-sm text-white placeholder-zinc-400 focus:border-lime-400 focus:outline-none focus:ring-2 focus:ring-lime-400/25"
-          />
-          {searchQuery && (
-            <button
-              type="button"
-              onClick={() => onSearchChange('')}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-full p-1 text-zinc-400 hover:text-white"
-              aria-label="ล้างคำค้นหา"
-            >
-              <X className="h-3.5 w-3.5" />
-            </button>
-          )}
         </div>
       </div>
     </header>
