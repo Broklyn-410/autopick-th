@@ -16,6 +16,7 @@ import {
 import Header from './components/Header';
 import Hero from './components/Hero';
 import CategorySidebar from './components/CategorySidebar';
+import CategoryShowcase from './components/CategoryShowcase';
 import ModelShowroom from './components/ModelShowroom';
 import ActiveModelBar from './components/ActiveModelBar';
 import ProductCard from './components/ProductCard';
@@ -348,6 +349,14 @@ export default function App() {
             />
 
             <div className="min-w-0 flex-1">
+              {/* All 11 Modules Visual Showcase (so visitors immediately see all categories on arrival) */}
+              {!activeModelSlug && !searchQuery.trim() && activeModule.id === 'automotive' && (
+                <CategoryShowcase
+                  countsByModule={countsByModule}
+                  onSelectModule={handleSelectModule}
+                />
+              )}
+
               {/* Car Model Showroom Grid (shown when browsing home with no active model/search) */}
               {!activeModelSlug && !searchQuery.trim() && visibleModels.length > 0 && (
                 <ModelShowroom
