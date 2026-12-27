@@ -14,6 +14,7 @@ import ModelShowroom from './components/ModelShowroom';
 import ActiveModelBar from './components/ActiveModelBar';
 import ProductCard from './components/ProductCard';
 import ProductModal from './components/ProductModal';
+import SocialShowcase from './components/SocialShowcase';
 import Footer from './components/Footer';
 
 const PAGE_SIZE = 24;
@@ -417,6 +418,8 @@ export default function App() {
           </>
         )}
       </main>
+
+      <SocialShowcase />
 
       <Footer
         totalModels={models.length}
