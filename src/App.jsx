@@ -289,6 +289,7 @@ export default function App() {
             searchQuery={searchQuery}
             onSearchChange={handleSearchChange}
             onSelectModel={handleSelectModel}
+            onSelectModule={handleSelectModule}
             onScrollToShowroom={() =>
               showroomRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
             }

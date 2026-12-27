@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowDownRight,
   CarFront,
+  ChevronLeft,
+  ChevronRight,
   Search,
   ShieldCheck,
   Sparkles,
@@ -9,29 +11,135 @@ import {
 } from 'lucide-react';
 import { formatThaiDate } from '../lib/format';
 
+const HERO_SLIDES = [
+  { id: 'brand', moduleId: null, src: './brand/hero-banner.jpg', alt: 'AutoSelect TH' },
+  { id: 'automotive', moduleId: 'automotive', src: './brand/banners/01_automotive.jpg', alt: 'Automotive — เลือกสินค้าตามยี่ห้อและรุ่นรถ' },
+  { id: 'ev-gadgets', moduleId: 'ev-gadgets', src: './brand/banners/02_ev_gadgets.jpg', alt: 'EV Gadgets — อุปกรณ์รถไฟฟ้า' },
+  { id: 'camping', moduleId: 'camping', src: './brand/banners/03_camping_outdoor.jpg', alt: 'Camping & Outdoor — อุปกรณ์แคมปิ้ง' },
+  { id: 'car-care', moduleId: 'car-care', src: './brand/banners/04_car_care_detailing.jpg', alt: 'Car Care & Detailing — ดูแลและทำความสะอาดรถ' },
+  { id: 'smart-car', moduleId: 'smart-car', src: './brand/banners/05_smart_car.jpg', alt: 'Smart Car — เทคโนโลยีและแกดเจ็ต' },
+  { id: 'road-trip', moduleId: 'road-trip', src: './brand/banners/06_road_trip_emergency.jpg', alt: 'Road Trip & Emergency — เดินทางและอุปกรณ์ฉุกเฉิน' },
+  { id: 'pickup-4x4', moduleId: 'pickup-4x4', src: './brand/banners/07_pickup_4x4.jpg', alt: 'Pickup & 4x4 — อุปกรณ์กระบะและออฟโรด' },
+  { id: 'diy-garage', moduleId: 'diy-garage', src: './brand/banners/08_diy_garage.jpg', alt: 'DIY & Garage — เครื่องมือช่าง' },
+  { id: 'pet-travel', moduleId: 'pet-travel', src: './brand/banners/09_pet_travel.jpg', alt: 'Pet Travel — เดินทางกับสัตว์เลี้ยง' },
+  { id: 'family-kids', moduleId: 'family-kids', src: './brand/banners/10_family_kids.jpg', alt: 'Family & Kids — แม่และเด็ก คาร์ซีท' },
+  { id: 'car-lifestyle', moduleId: 'car-lifestyle', src: './brand/banners/11_car_lifestyle.jpg', alt: 'Car Lifestyle — ของใช้และจัดระเบียบรถ' },
+];
+
 export default function Hero({
   models,
   totalProducts,
   updatedAt,
   searchQuery,
   onSearchChange,
+  onSelectModule,
   onScrollToShowroom,
 }) {
   const formattedDate = formatThaiDate(updatedAt);
+  const [slideIdx, setSlideIdx] = useState(0);
+  const [paused, setPaused] = useState(false);
+
+  useEffect(() => {
+    if (paused) return undefined;
+    const timer = setInterval(() => {
+      setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 4000);
+    return () => clearInterval(timer);
+  }, [paused]);
+
+  const activeSlide = HERO_SLIDES[slideIdx];
+
+  const handlePrev = (e) => {
+    e.stopPropagation();
+    setSlideIdx((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
+  };
+
+  const handleNext = (e) => {
+    e.stopPropagation();
+    setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+  };
+
+  const handleBannerClick = () => {
+    if (activeSlide.moduleId && onSelectModule) {
+      onSelectModule(activeSlide.moduleId);
+    } else if (onScrollToShowroom) {
+      onScrollToShowroom();
+    }
+  };
 
   return (
     <section className="relative overflow-hidden border-b border-zinc-800/80 bg-black text-white">
-      {/* Static Full-Width AutoSelect TH Hero Banner */}
-      <div className="relative mx-auto w-full max-w-7xl overflow-hidden">
-        <div className="relative aspect-[16/9] w-full sm:aspect-[21/9] lg:max-h-[420px]">
-          <img
-            src="./brand/hero-banner.jpg"
-            alt="AutoSelect TH"
-            className="h-full w-full object-cover object-center"
-          />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black to-transparent" />
-          <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-black/70 to-transparent" />
-          <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-black/70 to-transparent" />
+      {/* Auto-Sliding Hero Banner Carousel */}
+      <div
+        className="relative mx-auto w-full max-w-7xl overflow-hidden"
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+      >
+        <div
+          role="button"
+          tabIndex={0}
+          onClick={handleBannerClick}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' || e.key === ' ') handleBannerClick();
+          }}
+          aria-label={activeSlide.alt}
+          className="group relative aspect-[16/9] w-full cursor-pointer overflow-hidden bg-black sm:aspect-[21/9] lg:max-h-[430px]"
+        >
+          {HERO_SLIDES.map((slide, idx) => (
+            <img
+              key={slide.id}
+              src={slide.src}
+              alt={slide.alt}
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              className={`absolute inset-0 h-full w-full object-cover object-center transition-all duration-700 ease-out ${
+                idx === slideIdx
+                  ? 'opacity-100 scale-100'
+                  : 'pointer-events-none opacity-0 scale-[1.03]'
+              }`}
+            />
+          ))}
+
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/80 to-transparent" />
+          <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-black/60 to-transparent" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-black/60 to-transparent" />
+
+          {/* Prev / Next Arrows */}
+          <button
+            type="button"
+            onClick={handlePrev}
+            aria-label="แบนเนอร์ก่อนหน้า"
+            className="absolute left-3 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-zinc-950/70 text-white ring-1 ring-white/20 backdrop-blur transition hover:bg-lime-400 hover:text-zinc-950 sm:left-4 sm:h-10 sm:w-10"
+          >
+            <ChevronLeft className="h-5 w-5" />
+          </button>
+          <button
+            type="button"
+            onClick={handleNext}
+            aria-label="แบนเนอร์ถัดไป"
+            className="absolute right-3 top-1/2 z-10 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-zinc-950/70 text-white ring-1 ring-white/20 backdrop-blur transition hover:bg-lime-400 hover:text-zinc-950 sm:right-4 sm:h-10 sm:w-10"
+          >
+            <ChevronRight className="h-5 w-5" />
+          </button>
+
+          {/* Indicator Dots */}
+          <div className="absolute inset-x-0 bottom-3 z-10 flex items-center justify-center gap-1.5 px-4">
+            {HERO_SLIDES.map((slide, idx) => (
+              <button
+                key={slide.id}
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setSlideIdx(idx);
+                }}
+                aria-label={`ไปแบนเนอร์ ${slide.alt}`}
+                className={`h-1.5 rounded-full transition-all sm:h-2 ${
+                  idx === slideIdx
+                    ? 'w-7 bg-lime-400 shadow-[0_0_8px_rgba(190,242,0,0.8)]'
+                    : 'w-1.5 bg-white/40 hover:bg-white/75 sm:w-2'
+                }`}
+              />
+            ))}
+          </div>
         </div>
       </div>
 
